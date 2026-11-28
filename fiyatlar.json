@@ -56109,6 +56109,16 @@
       "tarife": null,
       "il": "Erzincan",
       "isim": "Erzincan Sosyal Tesisleri Misafirhane"
+    },
+    {
+      "fiyat_sivil": "800 TL",
+      "fiyat_kamu_personeli": null,
+      "fiyat_kurum_personeli": null,
+      "kaynak": "Kullanıcı fiyat bildirimi",
+      "gecerlilik": "27.11.2026 tarihli kullanıcı bildirimi. Kurum tarafından teyit edilmemiştir. Kişi veya oda başı olduğu bilinmiyor.",
+      "tarife": null,
+      "il": "Trabzon",
+      "isim": "TRT Trabzon Misafirhanesi"
     }
   ]
 }
