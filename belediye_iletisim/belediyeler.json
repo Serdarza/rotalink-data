@@ -1,6 +1,6 @@
 {
   "not": "Sosyal tesislerin bağlı olduğu belediyelerin resmî sitelerinde yayımlanan kurumsal e-posta adresleri. Kişisel adres tutulmaz.",
-  "guncelleme": "2026-10-09",
+  "guncelleme": "2026-12-01",
   "items": {
     "adana:adanabuyuksehir": {
       "belediye": "Adana Büyükşehir Belediyesi",
@@ -14,7 +14,7 @@
       "alan_adi": "adana.bel.tr",
       "eposta": "info@adana.bel.tr",
       "kaynak_url": "https://www.adana.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adana:cukurova": {
       "belediye": "Çukurova Belediyesi",
@@ -27,7 +27,7 @@
       "alan_adi": "cukurova.bel.tr",
       "eposta": "bilgi@cukurova.bel.tr",
       "kaynak_url": "https://cukurova.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adana:saricam": {
       "belediye": "Sarıçam Belediyesi",
@@ -38,7 +38,7 @@
       "alan_adi": "saricam.bel.tr",
       "eposta": "info@saricam.bel.tr",
       "kaynak_url": "https://saricam.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adana:seyhan": {
       "belediye": "Seyhan Belediyesi",
@@ -50,7 +50,7 @@
       "alan_adi": "seyhan.bel.tr",
       "eposta": "halkmasasi@seyhan.bel.tr",
       "kaynak_url": "https://seyhan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adana:yuregir": {
       "belediye": "Yüreğir Belediyesi",
@@ -62,7 +62,7 @@
       "alan_adi": "yuregir.bel.tr",
       "eposta": "bilgi@yuregir.bel.tr",
       "kaynak_url": "https://yuregir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adiyaman:adiyaman": {
       "belediye": "Adıyaman Belediyesi",
@@ -77,7 +77,7 @@
       "alan_adi": "adiyaman.bel.tr",
       "eposta": "iletisim@adiyaman.bel.tr",
       "kaynak_url": "https://adiyaman.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "adiyaman:kahta": {
       "belediye": "Kahta Belediyesi",
@@ -88,7 +88,7 @@
       "alan_adi": "kahta.bel.tr",
       "eposta": "info@kahta.bel.tr",
       "kaynak_url": "https://kahta.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "afyonkarahisar:afyonkarahisar": {
       "belediye": "Afyonkarahisar Belediyesi",
@@ -104,7 +104,7 @@
         "Afyonkarahisar Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "afyonkarahisar:bolvadin": {
       "belediye": "Bolvadin Belediyesi",
@@ -114,7 +114,7 @@
         "Eber Gölü Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "afyonkarahisar:dinar": {
       "belediye": "Dinar Belediyesi",
@@ -125,7 +125,7 @@
       "alan_adi": "dinar.bel.tr",
       "eposta": "dinar@dinar.bel.tr",
       "kaynak_url": "https://dinar.bel.tr/Default",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "afyonkarahisar:emirdag": {
       "belediye": "Emirdağ Belediyesi",
@@ -136,7 +136,7 @@
       "alan_adi": "emirdag.bel.tr",
       "eposta": "info@emirdag.bel.tr",
       "kaynak_url": "https://emirdag.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "afyonkarahisar:sandikli": {
       "belediye": "Sandıklı Belediyesi",
@@ -148,7 +148,7 @@
       "alan_adi": "sandikli.bel.tr",
       "eposta": "bilgi@sandikli.bel.tr",
       "kaynak_url": "https://sandikli.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "afyonkarahisar:sinanpasa": {
       "belediye": "Sinanpaşa Belediyesi",
@@ -159,7 +159,7 @@
       "alan_adi": "sinanpasa.bel.tr",
       "eposta": "info@sinanpasa.bel.tr",
       "kaynak_url": "https://sinanpasa.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "agri:agri": {
       "belediye": "Ağrı Belediyesi",
@@ -172,7 +172,7 @@
       "alan_adi": "agri.bel.tr",
       "eposta": "info@agri.bel.tr",
       "kaynak_url": "https://www.agri.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "agri:dogubayazit": {
       "belediye": "Doğubayazıt Belediyesi",
@@ -184,7 +184,7 @@
       "alan_adi": "dogubayazit.bel.tr",
       "eposta": "bilgi@dogubayazit.bel.tr",
       "kaynak_url": "https://dogubayazit.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "agri:eleskirt": {
       "belediye": "Eleşkirt Belediyesi",
@@ -195,7 +195,8 @@
       "alan_adi": "eleskirt.bel.tr",
       "eposta": "belediye@eleskirt.bel.tr",
       "kaynak_url": "https://eleskirt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "agri:patnos": {
       "belediye": "Patnos Belediyesi",
@@ -207,7 +208,7 @@
       "alan_adi": "patnos.bel.tr",
       "eposta": "patnos@patnos.bel.tr",
       "kaynak_url": "https://patnos.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aksaray:aksaray": {
       "belediye": "Aksaray Belediyesi",
@@ -226,7 +227,7 @@
       ],
       "alan_adi": "aksaray.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "aksaray:gulagac": {
       "belediye": "Gülağaç Belediyesi",
@@ -237,7 +238,7 @@
       "alan_adi": "gulagac.bel.tr",
       "eposta": "info@gulagac.bel.tr",
       "kaynak_url": "https://gulagac.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aksaray:guzelyurt": {
       "belediye": "Güzelyurt Belediyesi",
@@ -249,7 +250,7 @@
       "alan_adi": "guzelyurt.bel.tr",
       "eposta": "info@guzelyurt.bel.tr",
       "kaynak_url": "https://guzelyurt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aksaray:ortakoy": {
       "belediye": "Ortaköy Belediyesi",
@@ -260,7 +261,7 @@
       "alan_adi": "ortakoy.bel.tr",
       "eposta": "belediye@ortakoy.bel.tr",
       "kaynak_url": "https://ortakoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "amasya:amasya": {
       "belediye": "Amasya Belediyesi",
@@ -279,7 +280,7 @@
       "alan_adi": "amasya.bel.tr",
       "eposta": "amasya@amasya.bel.tr",
       "kaynak_url": "https://amasya.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "amasya:merzifon": {
       "belediye": "Merzifon Belediyesi",
@@ -291,7 +292,7 @@
       "alan_adi": "merzifon.bel.tr",
       "eposta": "iletisim@merzifon.bel.tr",
       "kaynak_url": "https://merzifon.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "amasya:suluova": {
       "belediye": "Suluova Belediyesi",
@@ -303,7 +304,7 @@
       "alan_adi": "suluova.bel.tr",
       "eposta": "hilalmasa@suluova.bel.tr",
       "kaynak_url": "https://suluova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "amasya:tasova": {
       "belediye": "Taşova Belediyesi",
@@ -315,7 +316,7 @@
       "alan_adi": "tasova.bel.tr",
       "eposta": "info@tasova.bel.tr",
       "kaynak_url": "https://tasova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ankara:altindag": {
       "belediye": "Altındağ Belediyesi",
@@ -327,7 +328,7 @@
       "alan_adi": "altindag.bel.tr",
       "eposta": "altinmasa@altindag.bel.tr",
       "kaynak_url": "https://altindag.bel.tr/tr",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ankara:ankarabuyuksehir": {
       "belediye": "Ankara Büyükşehir Belediyesi",
@@ -343,7 +344,7 @@
       ],
       "alan_adi": "ankara.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ankara:cankaya": {
       "belediye": "Çankaya Belediyesi",
@@ -356,7 +357,7 @@
       ],
       "alan_adi": "cankaya.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ankara:etimesgut": {
       "belediye": "Etimesgut Belediyesi",
@@ -367,7 +368,7 @@
       ],
       "alan_adi": "etimesgut.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ankara:kecioren": {
       "belediye": "Keçiören Belediyesi",
@@ -380,7 +381,7 @@
       "alan_adi": "kecioren.bel.tr",
       "eposta": "netmasa@kecioren.bel.tr",
       "kaynak_url": "https://kecioren.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ankara:yenimahalle": {
       "belediye": "Yenimahalle Belediyesi",
@@ -390,7 +391,7 @@
       ],
       "alan_adi": "yenimahalle.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "antalya:alanya": {
       "belediye": "Alanya Belediyesi",
@@ -400,9 +401,9 @@
         "Tepe Aile Çay Bahçesi ve Sosyal Tesisi"
       ],
       "alan_adi": "alanya.bel.tr",
-      "eposta": "ozelkalem@alanya.bel.tr",
-      "kaynak_url": "https://www.alanya.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "eposta": "cozummasasi@alanya.bel.tr",
+      "kaynak_url": "https://alanya.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "antalya:antalyabuyuksehir": {
       "belediye": "Antalya Büyükşehir Belediyesi",
@@ -420,7 +421,7 @@
       "alan_adi": "antalya.bel.tr",
       "eposta": "info@antalya.bel.tr",
       "kaynak_url": "https://antalya.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "antalya:kepez": {
       "belediye": "Kepez Belediyesi",
@@ -432,7 +433,7 @@
       ],
       "alan_adi": "kepez.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "antalya:konyaalti": {
       "belediye": "Konyaaltı Belediyesi",
@@ -444,7 +445,8 @@
       "alan_adi": "konyaalti.bel.tr",
       "eposta": "info@konyaalti.bel.tr",
       "kaynak_url": "https://konyaalti.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "antalya:muratpasa": {
       "belediye": "Muratpaşa Belediyesi",
@@ -457,7 +459,7 @@
         "Muratpaşa Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "antalya:serik": {
       "belediye": "Serik Belediyesi",
@@ -466,7 +468,7 @@
         "Serik Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ardahan:ardahan": {
       "belediye": "Ardahan Belediyesi",
@@ -480,7 +482,7 @@
       "alan_adi": "ardahan.bel.tr",
       "eposta": "info@ardahan.bel.tr",
       "kaynak_url": "https://ardahan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ardahan:cildir": {
       "belediye": "Çıldır Belediyesi",
@@ -492,7 +494,7 @@
       "alan_adi": "cildir.bel.tr",
       "eposta": "info@cildir.bel.tr",
       "kaynak_url": "https://cildir.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ardahan:gole": {
       "belediye": "Göle Belediyesi",
@@ -503,7 +505,7 @@
       "alan_adi": "gole.bel.tr",
       "eposta": "info@gole.bel.tr",
       "kaynak_url": "https://gole.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ardahan:posof": {
       "belediye": "Posof Belediyesi",
@@ -514,7 +516,7 @@
       "alan_adi": "posof.bel.tr",
       "eposta": "info@posof.bel.tr",
       "kaynak_url": "https://posof.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:ardanuc": {
       "belediye": "Ardanuç Belediyesi",
@@ -524,7 +526,7 @@
       ],
       "alan_adi": "ardanuc.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "artvin:arhavi": {
       "belediye": "Arhavi Belediyesi",
@@ -535,7 +537,7 @@
       "alan_adi": "arhavi.bel.tr",
       "eposta": "iletisim@arhavi.bel.tr",
       "kaynak_url": "https://arhavi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:artvin": {
       "belediye": "Artvin Belediyesi",
@@ -547,7 +549,7 @@
       "alan_adi": "artvin.bel.tr",
       "eposta": "artvin@artvin.bel.tr",
       "kaynak_url": "https://artvin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:borcka": {
       "belediye": "Borçka Belediyesi",
@@ -559,7 +561,7 @@
       "alan_adi": "borcka.bel.tr",
       "eposta": "bilgi@borcka.bel.tr",
       "kaynak_url": "https://www.borcka.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:hopa": {
       "belediye": "Hopa Belediyesi",
@@ -571,7 +573,7 @@
       "alan_adi": "hopa.bel.tr",
       "eposta": "belediye@hopa.bel.tr",
       "kaynak_url": "https://hopa.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:savsat": {
       "belediye": "Şavşat Belediyesi",
@@ -582,7 +584,7 @@
       "alan_adi": "savsat.bel.tr",
       "eposta": "savsat@savsat.bel.tr",
       "kaynak_url": "https://savsat.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "artvin:yusufeli": {
       "belediye": "Yusufeli Belediyesi",
@@ -593,7 +595,7 @@
       "alan_adi": "yusufeli.bel.tr",
       "eposta": "yusufeli@yusufeli.bel.tr",
       "kaynak_url": "https://yusufeli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aydin:aydin": {
       "belediye": "Aydın Belediyesi",
@@ -604,7 +606,8 @@
       "alan_adi": "aydin.bel.tr",
       "eposta": "info@aydin.bel.tr",
       "kaynak_url": "https://aydin.bel.tr/detail/5344/iletisim-bilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "aydin:aydinbuyuksehir": {
       "belediye": "Aydın Büyükşehir Belediyesi",
@@ -619,7 +622,8 @@
       "alan_adi": "aydin.bel.tr",
       "eposta": "info@aydin.bel.tr",
       "kaynak_url": "https://aydin.bel.tr/detail/5344/iletisim-bilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "aydin:didim": {
       "belediye": "Didim Belediyesi",
@@ -631,7 +635,7 @@
       "alan_adi": "didim.bel.tr",
       "eposta": "info@didim.bel.tr",
       "kaynak_url": "https://didim.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aydin:kusadasi": {
       "belediye": "Kuşadası Belediyesi",
@@ -642,7 +646,7 @@
       "alan_adi": "kusadasi.bel.tr",
       "eposta": "info@kusadasi.bel.tr",
       "kaynak_url": "https://kusadasi.bel.tr/tr",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aydin:nazilli": {
       "belediye": "Nazilli Belediyesi",
@@ -654,7 +658,7 @@
       "alan_adi": "nazilli.bel.tr",
       "eposta": "info@nazilli.bel.tr",
       "kaynak_url": "https://www.nazilli.bel.tr/home/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "aydin:soke": {
       "belediye": "Söke Belediyesi",
@@ -666,7 +670,7 @@
       "alan_adi": "soke.bel.tr",
       "eposta": "info@soke.bel.tr",
       "kaynak_url": "https://soke.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:adalar": {
       "belediye": "Adalar Belediyesi",
@@ -677,7 +681,7 @@
       "alan_adi": "adalar.bel.tr",
       "eposta": "iletisim@adalar.bel.tr",
       "kaynak_url": "https://adalar.bel.tr/iletisim-bilgileri/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:altieylul": {
       "belediye": "Altıeylül Belediyesi",
@@ -688,7 +692,7 @@
       "alan_adi": "altieylul.bel.tr",
       "eposta": "altieylul@altieylul.bel.tr",
       "kaynak_url": "https://altieylul.bel.tr/Home/Iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:ayvalik": {
       "belediye": "Ayvalık Belediyesi",
@@ -702,7 +706,7 @@
       ],
       "alan_adi": "ayvalik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "balikesir:balikesirbuyuksehir": {
       "belediye": "Balıkesir Büyükşehir Belediyesi",
@@ -718,7 +722,7 @@
       "alan_adi": "balikesir.bel.tr",
       "eposta": "belediye@balikesir.bel.tr",
       "kaynak_url": "https://balikesir.bel.tr/iletisim-merkezi",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:bigadic": {
       "belediye": "Bigadiç Belediyesi",
@@ -729,7 +733,7 @@
       "alan_adi": "bigadic.bel.tr",
       "eposta": "belediye@bigadic.bel.tr",
       "kaynak_url": "https://bigadic.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:burhaniye": {
       "belediye": "Burhaniye Belediyesi",
@@ -739,7 +743,7 @@
       ],
       "alan_adi": "burhaniye.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "balikesir:edremit": {
       "belediye": "Edremit Belediyesi",
@@ -752,7 +756,7 @@
       ],
       "alan_adi": "edremit.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "balikesir:erdek": {
       "belediye": "Erdek Belediyesi",
@@ -764,7 +768,7 @@
       "alan_adi": "erdek.bel.tr",
       "eposta": "erdek@erdek.bel.tr",
       "kaynak_url": "https://erdek.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:gonen": {
       "belediye": "Gönen Belediyesi",
@@ -776,7 +780,7 @@
       "alan_adi": "gonen.bel.tr",
       "eposta": "gonen@gonen.bel.tr",
       "kaynak_url": "https://gonen.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:marmara": {
       "belediye": "Marmara Belediyesi",
@@ -787,7 +791,7 @@
       "alan_adi": "marmara.bel.tr",
       "eposta": "info@marmara.bel.tr",
       "kaynak_url": "https://www.marmara.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "balikesir:sindirgi": {
       "belediye": "Sındırgı Belediyesi",
@@ -799,7 +803,7 @@
       "alan_adi": "sindirgi.bel.tr",
       "eposta": "belediye@sindirgi.bel.tr",
       "kaynak_url": "https://www.sindirgi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bartin:amasra": {
       "belediye": "Amasra Belediyesi",
@@ -813,7 +817,7 @@
       "alan_adi": "amasra.bel.tr",
       "eposta": "info@amasra.bel.tr",
       "kaynak_url": "https://amasra.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bartin:bartin": {
       "belediye": "Bartın Belediyesi",
@@ -828,7 +832,7 @@
       "alan_adi": "bartin.bel.tr",
       "eposta": "bartinbelediyesi@bartin.bel.tr",
       "kaynak_url": "https://bartin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bartin:inkumu": {
       "belediye": "İnkumu Belediyesi",
@@ -837,7 +841,7 @@
         "İnkumu Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bartin:kumluca": {
       "belediye": "Kumluca Belediyesi",
@@ -847,7 +851,7 @@
       ],
       "alan_adi": "kumluca.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bartin:kurucasile": {
       "belediye": "Kurucaşile Belediyesi",
@@ -858,7 +862,7 @@
       "alan_adi": "kurucasile.bel.tr",
       "eposta": "kurucasile@kurucasile.bel.tr",
       "kaynak_url": "https://kurucasile.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bartin:ulus": {
       "belediye": "Ulus Belediyesi",
@@ -870,7 +874,7 @@
       "alan_adi": "ulus.bel.tr",
       "eposta": "bilgi@ulus.bel.tr",
       "kaynak_url": "https://www.ulus.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "batman:batman": {
       "belediye": "Batman Belediyesi",
@@ -885,7 +889,7 @@
       "alan_adi": "batman.bel.tr",
       "eposta": "bilgi@batman.bel.tr",
       "kaynak_url": "https://batman.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "batman:hasankeyf": {
       "belediye": "Hasankeyf Belediyesi",
@@ -896,7 +900,7 @@
         "Hasankeyf Müze Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "batman:kozluk": {
       "belediye": "Kozluk Belediyesi",
@@ -907,7 +911,7 @@
       "alan_adi": "kozluk.bel.tr",
       "eposta": "bilgi@kozluk.bel.tr",
       "kaynak_url": "https://kozluk.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "batman:sason": {
       "belediye": "Sason Belediyesi",
@@ -917,7 +921,7 @@
       ],
       "alan_adi": "sason.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bayburt:arpali": {
       "belediye": "Arpalı Belediyesi",
@@ -926,7 +930,7 @@
         "Arpalı Cam Köprü Cafe Restoran"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bayburt:aydintepe": {
       "belediye": "Aydıntepe Belediyesi",
@@ -938,7 +942,7 @@
       "son_deneme": "2026-10-09",
       "alan_adi": "aydintepe.bel.tr",
       "kaynak_url": "https://aydintepe.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bayburt:bayburt": {
       "belediye": "Bayburt Belediyesi",
@@ -956,7 +960,7 @@
       "alan_adi": "bayburt.bel.tr",
       "eposta": "info@bayburt.bel.tr",
       "kaynak_url": "https://bayburt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bayburt:demirozu": {
       "belediye": "Demirözü Belediyesi",
@@ -967,7 +971,7 @@
       ],
       "alan_adi": "demirozu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bilecik:bilecik": {
       "belediye": "Bilecik Belediyesi",
@@ -981,7 +985,7 @@
       ],
       "alan_adi": "bilecik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bilecik:bozuyuk": {
       "belediye": "Bozüyük Belediyesi",
@@ -992,7 +996,7 @@
       "alan_adi": "bozuyuk.bel.tr",
       "eposta": "info@bozuyuk.bel.tr",
       "kaynak_url": "https://bozuyuk.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bingol:bingol": {
       "belediye": "Bingöl Belediyesi",
@@ -1004,7 +1008,7 @@
       "alan_adi": "bingol.bel.tr",
       "eposta": "iletisim@bingol.bel.tr",
       "kaynak_url": "https://bingol.bel.tr/tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bitlis:ahlat": {
       "belediye": "Ahlat Belediyesi",
@@ -1014,7 +1018,7 @@
       ],
       "alan_adi": "ahlat.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bitlis:tatvan": {
       "belediye": "Tatvan Belediyesi",
@@ -1026,7 +1030,8 @@
       "alan_adi": "tatvan.bel.tr",
       "eposta": "info@tatvan.bel.tr",
       "kaynak_url": "https://www.tatvan.bel.tr/bize-ulasin/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "bolu:bolu": {
       "belediye": "Bolu Belediyesi",
@@ -1038,7 +1043,7 @@
       ],
       "alan_adi": "bolu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bolu:gerede": {
       "belediye": "Gerede Belediyesi",
@@ -1049,7 +1054,7 @@
       "alan_adi": "gerede.bel.tr",
       "eposta": "belediye@gerede.bel.tr",
       "kaynak_url": "https://gerede.bel.tr/Default",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bolu:goynuk": {
       "belediye": "Göynük Belediyesi",
@@ -1059,7 +1064,7 @@
       ],
       "alan_adi": "goynuk.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bolu:mengen": {
       "belediye": "Mengen Belediyesi",
@@ -1071,7 +1076,7 @@
       "alan_adi": "mengen.bel.tr",
       "eposta": "info@mengen.bel.tr",
       "kaynak_url": "https://mengen.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bolu:seben": {
       "belediye": "Seben Belediyesi",
@@ -1083,7 +1088,7 @@
       "alan_adi": "seben.bel.tr",
       "eposta": "bilgi@seben.bel.tr",
       "kaynak_url": "https://seben.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "bolu:yenicaga": {
       "belediye": "Yeniçağa Belediyesi",
@@ -1093,7 +1098,7 @@
       ],
       "alan_adi": "yenicaga.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "burdur:bucak": {
       "belediye": "Bucak Belediyesi",
@@ -1106,7 +1111,7 @@
       "alan_adi": "bucak.bel.tr",
       "eposta": "info@bucak.bel.tr",
       "kaynak_url": "https://bucak.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "burdur:burdur": {
       "belediye": "Burdur Belediyesi",
@@ -1120,7 +1125,7 @@
       ],
       "alan_adi": "burdur.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "bursa:bursabuyuksehir": {
       "belediye": "Bursa Büyükşehir Belediyesi",
@@ -1149,8 +1154,8 @@
       ],
       "alan_adi": "bursa.bel.tr",
       "eposta": "beyazmasa@bursa.bel.tr",
-      "kaynak_url": "https://www.bursa.bel.tr:443/iletisim",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.bursa.bel.tr/iletisim",
+      "son_kontrol": "2026-12-01"
     },
     "bursa:osmangazi": {
       "belediye": "Osmangazi Belediyesi",
@@ -1159,9 +1164,9 @@
         "Osmangazi Belediyesi Değirmen Parkı Restaurant & Cafe"
       ],
       "alan_adi": "osmangazi.bel.tr",
-      "eposta": "info@osmangazi.bel.tr",
+      "eposta": "hizmetmasasi@osmangazi.bel.tr",
       "kaynak_url": "https://osmangazi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:ayvacik": {
       "belediye": "Ayvacık Belediyesi",
@@ -1172,7 +1177,7 @@
       "alan_adi": "ayvacik.bel.tr",
       "eposta": "info@ayvacik.bel.tr",
       "kaynak_url": "https://ayvacik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:biga": {
       "belediye": "Biga Belediyesi",
@@ -1183,7 +1188,7 @@
       "alan_adi": "biga.bel.tr",
       "eposta": "info@biga.bel.tr",
       "kaynak_url": "https://www.biga.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:bozcaada": {
       "belediye": "Bozcaada Belediyesi",
@@ -1193,7 +1198,7 @@
       ],
       "alan_adi": "bozcaada.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "canakkale:can": {
       "belediye": "Çan Belediyesi",
@@ -1204,7 +1209,7 @@
       "alan_adi": "can.bel.tr",
       "eposta": "info@can.bel.tr",
       "kaynak_url": "https://www.can.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:canakkale": {
       "belediye": "Çanakkale Belediyesi",
@@ -1222,7 +1227,7 @@
       ],
       "alan_adi": "canakkale.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "canakkale:eceabat": {
       "belediye": "Eceabat Belediyesi",
@@ -1233,7 +1238,7 @@
       "alan_adi": "eceabat.bel.tr",
       "eposta": "yazi.isleri@eceabat.bel.tr",
       "kaynak_url": "https://www.eceabat.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:ezine": {
       "belediye": "Ezine Belediyesi",
@@ -1244,7 +1249,7 @@
       "alan_adi": "ezine.bel.tr",
       "eposta": "info@ezine.bel.tr",
       "kaynak_url": "https://ezine.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:gelibolu": {
       "belediye": "Gelibolu Belediyesi",
@@ -1255,7 +1260,7 @@
       "alan_adi": "gelibolu.bel.tr",
       "eposta": "destek@gelibolu.bel.tr",
       "kaynak_url": "https://gelibolu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:geyikli": {
       "belediye": "Geyikli Belediyesi",
@@ -1264,7 +1269,7 @@
         "Geyikli Belediyesi Sahil Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "canakkale:gokceada": {
       "belediye": "Gökçeada Belediyesi",
@@ -1274,7 +1279,7 @@
       ],
       "alan_adi": "gokceada.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "canakkale:kucukkuyu": {
       "belediye": "Küçükkuyu Belediyesi",
@@ -1285,7 +1290,7 @@
       "alan_adi": "kucukkuyu.bel.tr",
       "eposta": "info@kucukkuyu.bel.tr",
       "kaynak_url": "https://www.kucukkuyu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "canakkale:lapseki": {
       "belediye": "Lapseki Belediyesi",
@@ -1296,7 +1301,7 @@
       "alan_adi": "lapseki.bel.tr",
       "eposta": "info@lapseki.bel.tr",
       "kaynak_url": "https://lapseki.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:cankiri": {
       "belediye": "Çankırı Belediyesi",
@@ -1313,7 +1318,7 @@
       "alan_adi": "cankiri.bel.tr",
       "eposta": "hilalmasa@cankiri.bel.tr",
       "kaynak_url": "https://cankiri.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:cerkes": {
       "belediye": "Çerkeş Belediyesi",
@@ -1324,7 +1329,7 @@
       "alan_adi": "cerkes.bel.tr",
       "eposta": "cerkesbelediyesi@cerkes.bel.tr",
       "kaynak_url": "https://cerkes.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:eldivan": {
       "belediye": "Eldivan Belediyesi",
@@ -1335,7 +1340,7 @@
       "alan_adi": "eldivan.bel.tr",
       "eposta": "bilgi@eldivan.bel.tr",
       "kaynak_url": "https://eldivan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:ilgaz": {
       "belediye": "Ilgaz Belediyesi",
@@ -1347,7 +1352,7 @@
       "alan_adi": "ilgaz.bel.tr",
       "eposta": "bilgi@ilgaz.bel.tr",
       "kaynak_url": "https://www.ilgaz.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:kursunlu": {
       "belediye": "Kurşunlu Belediyesi",
@@ -1358,7 +1363,7 @@
       "alan_adi": "kursunlu.bel.tr",
       "eposta": "info@kursunlu.bel.tr",
       "kaynak_url": "https://kursunlu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "cankiri:yaprakli": {
       "belediye": "Yapraklı Belediyesi",
@@ -1368,7 +1373,7 @@
       ],
       "alan_adi": "yaprakli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "corum:alaca": {
       "belediye": "Alaca Belediyesi",
@@ -1379,7 +1384,7 @@
       "alan_adi": "alaca.bel.tr",
       "eposta": "destek@alaca.bel.tr",
       "kaynak_url": "https://www.alaca.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "corum:bogazkale": {
       "belediye": "Boğazkale Belediyesi",
@@ -1390,7 +1395,7 @@
       "alan_adi": "bogazkale.bel.tr",
       "eposta": "bilgi@bogazkale.bel.tr",
       "kaynak_url": "https://bogazkale.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "corum:corum": {
       "belediye": "Çorum Belediyesi",
@@ -1406,7 +1411,7 @@
         "KentPark Çorum Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "corum:iskilip": {
       "belediye": "İskilip Belediyesi",
@@ -1417,7 +1422,7 @@
       "alan_adi": "iskilip.bel.tr",
       "eposta": "iskilip@iskilip.bel.tr",
       "kaynak_url": "https://www.iskilip.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "corum:kargi": {
       "belediye": "Kargı Belediyesi",
@@ -1427,7 +1432,7 @@
       ],
       "alan_adi": "kargi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "corum:oguzlar": {
       "belediye": "Oğuzlar Belediyesi",
@@ -1437,7 +1442,7 @@
       ],
       "alan_adi": "oguzlar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "corum:osmancik": {
       "belediye": "Osmancık Belediyesi",
@@ -1447,7 +1452,7 @@
       ],
       "alan_adi": "osmancik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "corum:sungurlu": {
       "belediye": "Sungurlu Belediyesi",
@@ -1456,7 +1461,7 @@
         "Sungurlu Belediyesi Kentpark Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "denizli:acipayam": {
       "belediye": "Acıpayam Belediyesi",
@@ -1467,7 +1472,7 @@
       "alan_adi": "acipayam.bel.tr",
       "eposta": "bilgi@acipayam.bel.tr",
       "kaynak_url": "https://www.acipayam.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:buldan": {
       "belediye": "Buldan Belediyesi",
@@ -1478,7 +1483,7 @@
       "alan_adi": "buldan.bel.tr",
       "eposta": "info@buldan.bel.tr",
       "kaynak_url": "https://buldan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:cardak": {
       "belediye": "Çardak Belediyesi",
@@ -1487,7 +1492,7 @@
         "Çardak Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "denizli:civril": {
       "belediye": "Çivril Belediyesi",
@@ -1499,7 +1504,7 @@
       "alan_adi": "civril.bel.tr",
       "eposta": "info@civril.bel.tr",
       "kaynak_url": "https://www.civril.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:denizlibuyuksehir": {
       "belediye": "Denizli Büyükşehir Belediyesi",
@@ -1516,9 +1521,9 @@
         "Denizli Büyükşehir Belediyesi Sosyal Tesisler"
       ],
       "alan_adi": "denizli.bel.tr",
-      "eposta": "denizli@denizli.bel.tr",
+      "eposta": "bilgi@denizli.bel.tr",
       "kaynak_url": "https://denizli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:honaz": {
       "belediye": "Honaz Belediyesi",
@@ -1529,7 +1534,7 @@
       "alan_adi": "honaz.bel.tr",
       "eposta": "info@honaz.bel.tr",
       "kaynak_url": "https://honaz.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:merkezefendi": {
       "belediye": "Merkezefendi Belediyesi",
@@ -1541,7 +1546,7 @@
       "alan_adi": "merkezefendi.bel.tr",
       "eposta": "merkezefendi@merkezefendi.bel.tr",
       "kaynak_url": "https://merkezefendi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:pamukkale": {
       "belediye": "Pamukkale Belediyesi",
@@ -1554,7 +1559,7 @@
       "alan_adi": "pamukkale.bel.tr",
       "eposta": "pamukkale@pamukkale.bel.tr",
       "kaynak_url": "https://pamukkale.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "denizli:tavas": {
       "belediye": "Tavas Belediyesi",
@@ -1565,7 +1570,7 @@
       "alan_adi": "tavas.bel.tr",
       "eposta": "info@tavas.bel.tr",
       "kaynak_url": "https://tavas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "diyarbakir:baglar": {
       "belediye": "Bağlar Belediyesi",
@@ -1576,7 +1581,7 @@
       "alan_adi": "baglar.bel.tr",
       "eposta": "bilgi@baglar.bel.tr",
       "kaynak_url": "https://www.baglar.bel.tr/tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "diyarbakir:bismil": {
       "belediye": "Bismil Belediyesi",
@@ -1586,7 +1591,7 @@
       ],
       "alan_adi": "bismil.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:cermik": {
       "belediye": "Çermik Belediyesi",
@@ -1596,7 +1601,7 @@
       ],
       "alan_adi": "cermik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:cungus": {
       "belediye": "Çüngüş Belediyesi",
@@ -1606,7 +1611,7 @@
       ],
       "alan_adi": "cungus.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:diyarbakirbuyuksehir": {
       "belediye": "Diyarbakır Büyükşehir Belediyesi",
@@ -1620,7 +1625,7 @@
       ],
       "alan_adi": "diyarbakir.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:egil": {
       "belediye": "Eğil Belediyesi",
@@ -1631,7 +1636,7 @@
       ],
       "alan_adi": "egil.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:ergani": {
       "belediye": "Ergani Belediyesi",
@@ -1641,7 +1646,7 @@
       ],
       "alan_adi": "ergani.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "diyarbakir:kayapinar": {
       "belediye": "Kayapınar Belediyesi",
@@ -1653,7 +1658,7 @@
       "alan_adi": "kayapinar.bel.tr",
       "eposta": "info@kayapinar.bel.tr",
       "kaynak_url": "https://kayapinar.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "diyarbakir:silvan": {
       "belediye": "Silvan Belediyesi",
@@ -1664,7 +1669,7 @@
       "alan_adi": "silvan.bel.tr",
       "eposta": "bilgi@silvan.bel.tr",
       "kaynak_url": "https://silvan.bel.tr/bize-ulasin",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "diyarbakir:yenisehir": {
       "belediye": "Yenişehir Belediyesi",
@@ -1675,7 +1680,7 @@
       "alan_adi": "yenisehir.bel.tr",
       "eposta": "bilgi@yenisehir.bel.tr",
       "kaynak_url": "https://yenisehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "duzce:akcakoca": {
       "belediye": "Akçakoca Belediyesi",
@@ -1685,7 +1690,7 @@
         "Ceneviz Kalesi Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "duzce:cilimli": {
       "belediye": "Çilimli Belediyesi",
@@ -1696,7 +1701,7 @@
       "alan_adi": "cilimli.bel.tr",
       "eposta": "bilgi@cilimli.bel.tr",
       "kaynak_url": "https://www.cilimli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "duzce:cumayeri": {
       "belediye": "Cumayeri Belediyesi",
@@ -1708,7 +1713,7 @@
       "alan_adi": "cumayeri.bel.tr",
       "eposta": "info@cumayeri.bel.tr",
       "kaynak_url": "https://cumayeri.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "duzce:duzce": {
       "belediye": "Düzce Belediyesi",
@@ -1724,7 +1729,7 @@
       "alan_adi": "duzce.bel.tr",
       "eposta": "info@duzce.bel.tr",
       "kaynak_url": "https://duzce.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "duzce:golyaka": {
       "belediye": "Gölyaka Belediyesi",
@@ -1737,7 +1742,7 @@
       "alan_adi": "golyaka.bel.tr",
       "eposta": "bilgi@golyaka.bel.tr",
       "kaynak_url": "https://golyaka.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "duzce:gumusova": {
       "belediye": "Gümüşova Belediyesi",
@@ -1748,7 +1753,7 @@
       "alan_adi": "gumusova.bel.tr",
       "eposta": "bilgi@gumusova.bel.tr",
       "kaynak_url": "https://gumusova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "edirne:edirne": {
       "belediye": "Edirne Belediyesi",
@@ -1767,7 +1772,7 @@
       "alan_adi": "edirne.bel.tr",
       "eposta": "info@edirne.bel.tr",
       "kaynak_url": "https://edirne.bel.tr/home/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "edirne:enez": {
       "belediye": "Enez Belediyesi",
@@ -1778,7 +1783,7 @@
       "alan_adi": "enez.bel.tr",
       "eposta": "iletisim@enez.bel.tr",
       "kaynak_url": "https://enez.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "edirne:havsa": {
       "belediye": "Havsa Belediyesi",
@@ -1788,7 +1793,7 @@
       ],
       "alan_adi": "havsa.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "edirne:ipsala": {
       "belediye": "İpsala Belediyesi",
@@ -1799,7 +1804,7 @@
       "alan_adi": "ipsala.bel.tr",
       "eposta": "iletisim@ipsala.bel.tr",
       "kaynak_url": "https://ipsala.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "edirne:kesan": {
       "belediye": "Keşan Belediyesi",
@@ -1810,7 +1815,7 @@
       ],
       "alan_adi": "kesan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "edirne:suloglu": {
       "belediye": "Süloğlu Belediyesi",
@@ -1819,7 +1824,7 @@
         "Süloğlu Belediyesi Gölet Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "edirne:uzunkopru": {
       "belediye": "Uzunköprü Belediyesi",
@@ -1831,7 +1836,8 @@
       "alan_adi": "uzunkopru.bel.tr",
       "eposta": "ozelkalem@uzunkopru.bel.tr",
       "kaynak_url": "https://uzunkopru.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "elazig:baskil": {
       "belediye": "Baskil Belediyesi",
@@ -1842,7 +1848,7 @@
       "alan_adi": "baskil.bel.tr",
       "eposta": "baskil@baskil.bel.tr",
       "kaynak_url": "https://baskil.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "elazig:elazig": {
       "belediye": "Elazığ Belediyesi",
@@ -1860,7 +1866,8 @@
       "alan_adi": "elazig.bel.tr",
       "eposta": "elazig@elazig.bel.tr",
       "kaynak_url": "https://www.elazig.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "elazig:elazigbuyuksehir": {
       "belediye": "Elazığ Büyükşehir Belediyesi",
@@ -1871,7 +1878,8 @@
       "alan_adi": "elazig.bel.tr",
       "eposta": "elazig@elazig.bel.tr",
       "kaynak_url": "https://www.elazig.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "elazig:karakocan": {
       "belediye": "Karakoçan Belediyesi",
@@ -1882,7 +1890,7 @@
       "alan_adi": "karakocan.bel.tr",
       "eposta": "karakocan@karakocan.bel.tr",
       "kaynak_url": "https://karakocan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "elazig:keban": {
       "belediye": "Keban Belediyesi",
@@ -1893,7 +1901,7 @@
       "alan_adi": "keban.bel.tr",
       "eposta": "info@keban.bel.tr",
       "kaynak_url": "https://keban.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "elazig:kovancilar": {
       "belediye": "Kovancılar Belediyesi",
@@ -1904,7 +1912,7 @@
       "alan_adi": "kovancilar.bel.tr",
       "eposta": "info@kovancilar.bel.tr",
       "kaynak_url": "https://www.kovancilar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "elazig:maden": {
       "belediye": "Maden Belediyesi",
@@ -1915,7 +1923,7 @@
       "alan_adi": "maden.bel.tr",
       "eposta": "bilgi@maden.bel.tr",
       "kaynak_url": "https://maden.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "elazig:palu": {
       "belediye": "Palu Belediyesi",
@@ -1926,7 +1934,7 @@
       "alan_adi": "palu.bel.tr",
       "eposta": "belediye@palu.bel.tr",
       "kaynak_url": "https://palu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:cayirli": {
       "belediye": "Çayırlı Belediyesi",
@@ -1937,7 +1945,7 @@
       "alan_adi": "cayirli.bel.tr",
       "eposta": "bilgi@cayirli.bel.tr",
       "kaynak_url": "https://cayirli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:erzincan": {
       "belediye": "Erzincan Belediyesi",
@@ -1952,7 +1960,7 @@
       "alan_adi": "erzincan.bel.tr",
       "eposta": "info@erzincan.bel.tr",
       "kaynak_url": "https://erzincan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:ilic": {
       "belediye": "İliç Belediyesi",
@@ -1963,7 +1971,7 @@
       "alan_adi": "ilic.bel.tr",
       "eposta": "ilic@ilic.bel.tr",
       "kaynak_url": "https://ilic.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:kemah": {
       "belediye": "Kemah Belediyesi",
@@ -1975,7 +1983,7 @@
       "alan_adi": "kemah.bel.tr",
       "eposta": "info@kemah.bel.tr",
       "kaynak_url": "https://kemah.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:kemaliye": {
       "belediye": "Kemaliye Belediyesi",
@@ -1987,7 +1995,7 @@
       "alan_adi": "kemaliye.bel.tr",
       "eposta": "info@kemaliye.bel.tr",
       "kaynak_url": "https://kemaliye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:refahiye": {
       "belediye": "Refahiye Belediyesi",
@@ -1998,7 +2006,7 @@
       "alan_adi": "refahiye.bel.tr",
       "eposta": "bilgi@refahiye.bel.tr",
       "kaynak_url": "https://refahiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:tercan": {
       "belediye": "Tercan Belediyesi",
@@ -2009,7 +2017,7 @@
       "alan_adi": "tercan.bel.tr",
       "eposta": "info@tercan.bel.tr",
       "kaynak_url": "https://tercan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzincan:uzumlu": {
       "belediye": "Üzümlü Belediyesi",
@@ -2020,7 +2028,7 @@
       "alan_adi": "uzumlu.bel.tr",
       "eposta": "bilgi@uzumlu.bel.tr",
       "kaynak_url": "https://uzumlu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzurum:aziziye": {
       "belediye": "Aziziye Belediyesi",
@@ -2031,7 +2039,7 @@
       "alan_adi": "aziziye.bel.tr",
       "eposta": "aziziye@aziziye.bel.tr",
       "kaynak_url": "https://aziziye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzurum:erzurumbuyuksehir": {
       "belediye": "Erzurum Büyükşehir Belediyesi",
@@ -2046,7 +2054,7 @@
       ],
       "alan_adi": "erzurum.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "erzurum:hinis": {
       "belediye": "Hınıs Belediyesi",
@@ -2056,7 +2064,7 @@
       ],
       "alan_adi": "hinis.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "erzurum:ispir": {
       "belediye": "İspir Belediyesi",
@@ -2067,7 +2075,7 @@
       "alan_adi": "ispir.bel.tr",
       "eposta": "bilgi@ispir.bel.tr",
       "kaynak_url": "https://ispir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzurum:karacoban": {
       "belediye": "Karaçoban Belediyesi",
@@ -2078,7 +2086,7 @@
       "alan_adi": "karacoban.bel.tr",
       "eposta": "karacobanbelediyesi@karacoban.bel.tr",
       "kaynak_url": "https://karacoban.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzurum:oltu": {
       "belediye": "Oltu Belediyesi",
@@ -2089,7 +2097,7 @@
       "alan_adi": "oltu.bel.tr",
       "eposta": "oltu@oltu.bel.tr",
       "kaynak_url": "https://oltu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "erzurum:pasinler": {
       "belediye": "Pasinler Belediyesi",
@@ -2098,7 +2106,7 @@
         "Pasinler Belediyesi Kaplıca Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "erzurum:yakutiye": {
       "belediye": "Yakutiye Belediyesi",
@@ -2109,7 +2117,7 @@
       "alan_adi": "yakutiye.bel.tr",
       "eposta": "yakutiye@yakutiye.bel.tr",
       "kaynak_url": "https://yakutiye.bel.tr/iletisim.php",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "eskisehir:beylikova": {
       "belediye": "Beylikova Belediyesi",
@@ -2119,7 +2127,7 @@
       ],
       "alan_adi": "beylikova.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "eskisehir:cifteler": {
       "belediye": "Çifteler Belediyesi",
@@ -2129,7 +2137,7 @@
       ],
       "alan_adi": "cifteler.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "eskisehir:eskisehir": {
       "belediye": "Eskişehir Belediyesi",
@@ -2140,7 +2148,8 @@
       "alan_adi": "eskisehir.bel.tr",
       "eposta": "info@eskisehir.bel.tr",
       "kaynak_url": "https://eskisehir.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "eskisehir:eskisehirbuyuksehir": {
       "belediye": "Eskişehir Büyükşehir Belediyesi",
@@ -2157,7 +2166,8 @@
       "alan_adi": "eskisehir.bel.tr",
       "eposta": "info@eskisehir.bel.tr",
       "kaynak_url": "https://eskisehir.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "eskisehir:mihaliccik": {
       "belediye": "Mihalıççık Belediyesi",
@@ -2168,7 +2178,7 @@
       "alan_adi": "mihaliccik.bel.tr",
       "eposta": "bilgi@mihaliccik.bel.tr",
       "kaynak_url": "https://mihaliccik.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "eskisehir:odunpazari": {
       "belediye": "Odunpazarı Belediyesi",
@@ -2181,7 +2191,7 @@
       "alan_adi": "odunpazari.bel.tr",
       "eposta": "halkmasasi@odunpazari.bel.tr",
       "kaynak_url": "https://www.odunpazari.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "eskisehir:seyitgazi": {
       "belediye": "Seyitgazi Belediyesi",
@@ -2189,8 +2199,11 @@
       "tesisler": [
         "Seyitgazi Belediyesi Sosyal Tesisleri"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "seyitgazi@seyitgazi.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "seyitgazi.bel.tr",
+      "kaynak_url": "https://www.seyitgazi.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "eskisehir:sivrihisar": {
       "belediye": "Sivrihisar Belediyesi",
@@ -2200,7 +2213,7 @@
       ],
       "alan_adi": "sivrihisar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "eskisehir:tepebasi": {
       "belediye": "Tepebaşı Belediyesi",
@@ -2214,7 +2227,7 @@
       "alan_adi": "tepebasi.bel.tr",
       "eposta": "bilgi@tepebasi.bel.tr",
       "kaynak_url": "https://tepebasi.bel.tr/Iletisim/IletisimBilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gaziantep:araban": {
       "belediye": "Araban Belediyesi",
@@ -2225,7 +2238,7 @@
       "alan_adi": "araban.bel.tr",
       "eposta": "iletisim@araban.bel.tr",
       "kaynak_url": "https://araban.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gaziantep:gaziantepbuyuksehir": {
       "belediye": "Gaziantep Büyükşehir Belediyesi",
@@ -2240,7 +2253,7 @@
       "alan_adi": "gaziantep.bel.tr",
       "eposta": "iletisim@gaziantep.bel.tr",
       "kaynak_url": "https://gaziantep.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gaziantep:islahiye": {
       "belediye": "İslahiye Belediyesi",
@@ -2251,7 +2264,7 @@
       "alan_adi": "islahiye.bel.tr",
       "eposta": "info@islahiye.bel.tr",
       "kaynak_url": "https://islahiye.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gaziantep:sahibey": {
       "belediye": "Şahibey Belediyesi",
@@ -2260,7 +2273,7 @@
         "Şahibey Belediyesi Akkent Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "gaziantep:sahinbey": {
       "belediye": "Şahinbey Belediyesi",
@@ -2294,7 +2307,7 @@
       ],
       "alan_adi": "sahinbey.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "gaziantep:sehitkamil": {
       "belediye": "Şehitkamil Belediyesi",
@@ -2311,7 +2324,7 @@
         "Sehitkamil Belediyesi Melvana Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "giresun:bulancak": {
       "belediye": "Bulancak Belediyesi",
@@ -2324,7 +2337,7 @@
       "alan_adi": "bulancak.bel.tr",
       "eposta": "bulancak@bulancak.bel.tr",
       "kaynak_url": "https://bulancak.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:canakci": {
       "belediye": "Çanakçı Belediyesi",
@@ -2335,7 +2348,7 @@
       "alan_adi": "canakci.bel.tr",
       "eposta": "info@canakci.bel.tr",
       "kaynak_url": "https://www.canakci.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:dereli": {
       "belediye": "Dereli Belediyesi",
@@ -2346,7 +2359,7 @@
       "alan_adi": "dereli.bel.tr",
       "eposta": "dereli@dereli.bel.tr",
       "kaynak_url": "https://www.dereli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:espiye": {
       "belediye": "Espiye Belediyesi",
@@ -2357,7 +2370,8 @@
       "alan_adi": "espiye.bel.tr",
       "eposta": "espiye@espiye.bel.tr",
       "kaynak_url": "https://www.espiye.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "giresun:giresun": {
       "belediye": "Giresun Belediyesi",
@@ -2371,7 +2385,7 @@
       "alan_adi": "giresun.bel.tr",
       "eposta": "halklailiskiler@giresun.bel.tr",
       "kaynak_url": "https://giresun.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:gorele": {
       "belediye": "Görele Belediyesi",
@@ -2383,7 +2397,7 @@
       "alan_adi": "gorele.bel.tr",
       "eposta": "info@gorele.bel.tr",
       "kaynak_url": "https://www.gorele.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:piraziz": {
       "belediye": "Piraziz Belediyesi",
@@ -2394,7 +2408,7 @@
       "alan_adi": "piraziz.bel.tr",
       "eposta": "piraziz@piraziz.bel.tr",
       "kaynak_url": "https://piraziz.bel.tr/bize-ulasin/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:sebinkarahisar": {
       "belediye": "Şebinkarahisar Belediyesi",
@@ -2405,7 +2419,7 @@
       "alan_adi": "sebinkarahisar.bel.tr",
       "eposta": "belediye@sebinkarahisar.bel.tr",
       "kaynak_url": "https://sebinkarahisar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "giresun:tirebolu": {
       "belediye": "Tirebolu Belediyesi",
@@ -2416,7 +2430,7 @@
       "alan_adi": "tirebolu.bel.tr",
       "eposta": "info@tirebolu.bel.tr",
       "kaynak_url": "https://www.tirebolu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:gumushane": {
       "belediye": "Gümüşhane Belediyesi",
@@ -2429,8 +2443,8 @@
       ],
       "alan_adi": "gumushane.bel.tr",
       "eposta": "info@gumushane.bel.tr",
-      "kaynak_url": "https://gumushane.bel.tr/2/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://gumushane.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:kelkit": {
       "belediye": "Kelkit Belediyesi",
@@ -2441,7 +2455,7 @@
       "alan_adi": "kelkit.bel.tr",
       "eposta": "info@kelkit.bel.tr",
       "kaynak_url": "https://kelkit.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:kose": {
       "belediye": "Köse Belediyesi",
@@ -2452,7 +2466,7 @@
       "alan_adi": "kose.bel.tr",
       "eposta": "info@kose.bel.tr",
       "kaynak_url": "https://kose.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:kurtun": {
       "belediye": "Kürtün Belediyesi",
@@ -2463,7 +2477,7 @@
       "alan_adi": "kurtun.bel.tr",
       "eposta": "info@kurtun.bel.tr",
       "kaynak_url": "https://kurtun.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:siran": {
       "belediye": "Şiran Belediyesi",
@@ -2475,7 +2489,7 @@
       "alan_adi": "siran.bel.tr",
       "eposta": "info@siran.bel.tr",
       "kaynak_url": "https://siran.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "gumushane:torul": {
       "belediye": "Torul Belediyesi",
@@ -2487,7 +2501,7 @@
       "alan_adi": "torul.bel.tr",
       "eposta": "info@torul.bel.tr",
       "kaynak_url": "https://torul.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hakkari:cukurca": {
       "belediye": "Çukurca Belediyesi",
@@ -2498,7 +2512,7 @@
       ],
       "alan_adi": "cukurca.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hakkari:derecik": {
       "belediye": "Derecik Belediyesi",
@@ -2509,7 +2523,7 @@
       "alan_adi": "derecik.bel.tr",
       "eposta": "info@derecik.bel.tr",
       "kaynak_url": "https://www.derecik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hakkari:hakkari": {
       "belediye": "Hakkari Belediyesi",
@@ -2522,7 +2536,8 @@
       "alan_adi": "hakkari.bel.tr",
       "eposta": "bilgi@hakkari.bel.tr",
       "kaynak_url": "https://hakkari.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "hakkari:semdinli": {
       "belediye": "Şemdinli Belediyesi",
@@ -2532,7 +2547,7 @@
       ],
       "alan_adi": "semdinli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hakkari:yuksekova": {
       "belediye": "Yüksekova Belediyesi",
@@ -2543,7 +2558,7 @@
       ],
       "alan_adi": "yuksekova.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hatay:altinozu": {
       "belediye": "Altınözü Belediyesi",
@@ -2554,7 +2569,7 @@
       "alan_adi": "altinozu.bel.tr",
       "eposta": "info@altinozu.bel.tr",
       "kaynak_url": "https://altinozu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:antakya": {
       "belediye": "Antakya Belediyesi",
@@ -2566,7 +2581,7 @@
       "alan_adi": "antakya.bel.tr",
       "eposta": "info@antakya.bel.tr",
       "kaynak_url": "https://antakya.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:arsuz": {
       "belediye": "Arsuz Belediyesi",
@@ -2576,7 +2591,7 @@
       ],
       "alan_adi": "arsuz.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hatay:belen": {
       "belediye": "Belen Belediyesi",
@@ -2587,7 +2602,7 @@
       "alan_adi": "belen.bel.tr",
       "eposta": "info@belen.bel.tr",
       "kaynak_url": "https://belen.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:defne": {
       "belediye": "Defne Belediyesi",
@@ -2598,7 +2613,7 @@
       "alan_adi": "defne.bel.tr",
       "eposta": "iletisim@defne.bel.tr",
       "kaynak_url": "https://defne.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:dortyol": {
       "belediye": "Dörtyol Belediyesi",
@@ -2610,7 +2625,7 @@
       "alan_adi": "dortyol.bel.tr",
       "eposta": "bilgi@dortyol.bel.tr",
       "kaynak_url": "https://www.dortyol.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:hataybuyuksehir": {
       "belediye": "Hatay Büyükşehir Belediyesi",
@@ -2622,7 +2637,7 @@
       "alan_adi": "hatay.bel.tr",
       "eposta": "iletisim@hatay.bel.tr",
       "kaynak_url": "https://hatay.bel.tr/AnaSayfa",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:iskenderun": {
       "belediye": "İskenderun Belediyesi",
@@ -2633,7 +2648,7 @@
       ],
       "alan_adi": "iskenderun.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hatay:karaagac": {
       "belediye": "Karaağaç Belediyesi",
@@ -2642,7 +2657,7 @@
         "Karaağaç Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hatay:reyhanli": {
       "belediye": "Reyhanlı Belediyesi",
@@ -2654,7 +2669,7 @@
       "alan_adi": "reyhanli.bel.tr",
       "eposta": "reyhanli@reyhanli.bel.tr",
       "kaynak_url": "https://reyhanli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "hatay:sehir": {
       "belediye": "Şehir Belediyesi",
@@ -2663,7 +2678,7 @@
         "Hatay Büyük Şehir Belediyesi Habibi Neccar Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "hatay:yayladagi": {
       "belediye": "Yayladağı Belediyesi",
@@ -2673,7 +2688,7 @@
       ],
       "alan_adi": "yayladagi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "igdir:aralik": {
       "belediye": "Aralık Belediyesi",
@@ -2682,7 +2697,7 @@
         "Aralık Belediyesi Kent Park Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "igdir:igdir": {
       "belediye": "Iğdır Belediyesi",
@@ -2694,7 +2709,7 @@
         "Iğdır Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "igdir:karakoyunlu": {
       "belediye": "Karakoyunlu Belediyesi",
@@ -2704,7 +2719,7 @@
       ],
       "alan_adi": "karakoyunlu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "igdir:tuzluca": {
       "belediye": "Tuzluca Belediyesi",
@@ -2715,7 +2730,7 @@
       "alan_adi": "tuzluca.bel.tr",
       "eposta": "bilgi@tuzluca.bel.tr",
       "kaynak_url": "https://tuzluca.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "isparta:egirdir": {
       "belediye": "Eğirdir Belediyesi",
@@ -2727,7 +2742,7 @@
       "alan_adi": "egirdir.bel.tr",
       "eposta": "info@egirdir.bel.tr",
       "kaynak_url": "https://egirdir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "isparta:isparta": {
       "belediye": "Isparta Belediyesi",
@@ -2742,7 +2757,7 @@
       "alan_adi": "isparta.bel.tr",
       "eposta": "info@isparta.bel.tr",
       "kaynak_url": "https://isparta.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "isparta:senirkent": {
       "belediye": "Senirkent Belediyesi",
@@ -2753,7 +2768,7 @@
       "alan_adi": "senirkent.bel.tr",
       "eposta": "belediye@senirkent.bel.tr",
       "kaynak_url": "https://senirkent.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "isparta:sutculer": {
       "belediye": "Sütçüler Belediyesi",
@@ -2762,7 +2777,7 @@
         "Yeşildere Mesirelik Alanı ve Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "isparta:yalvac": {
       "belediye": "Yalvaç Belediyesi",
@@ -2773,7 +2788,7 @@
       "alan_adi": "yalvac.bel.tr",
       "eposta": "info@yalvac.bel.tr",
       "kaynak_url": "https://yalvac.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "isparta:yenisarbademli": {
       "belediye": "Yenişarbademli Belediyesi",
@@ -2783,7 +2798,7 @@
       ],
       "alan_adi": "yenisarbademli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:avcilar": {
       "belediye": "Avcılar Belediyesi",
@@ -2794,7 +2809,7 @@
       "alan_adi": "avcilar.bel.tr",
       "eposta": "halkmasasi@avcilar.bel.tr",
       "kaynak_url": "https://avcilar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "istanbul:bahcelievler": {
       "belediye": "Bahçelievler Belediyesi",
@@ -2805,7 +2820,7 @@
         "Sempati Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:beykoz": {
       "belediye": "Beykoz Belediyesi",
@@ -2815,7 +2830,7 @@
       ],
       "alan_adi": "beykoz.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:beyoglu": {
       "belediye": "Beyoğlu Belediyesi",
@@ -2826,7 +2841,7 @@
       "alan_adi": "beyoglu.bel.tr",
       "eposta": "iletisim@beyoglu.bel.tr",
       "kaynak_url": "https://beyoglu.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "istanbul:buyukcekmece": {
       "belediye": "Büyükçekmece Belediyesi",
@@ -2836,7 +2851,7 @@
         "Büyükçekmece Belediyesi Orhan Veli Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:cekmekoy": {
       "belediye": "Çekmeköy Belediyesi",
@@ -2847,7 +2862,7 @@
       "alan_adi": "cekmekoy.bel.tr",
       "eposta": "info@cekmekoy.bel.tr",
       "kaynak_url": "https://cekmekoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "istanbul:eyupsultan": {
       "belediye": "Eyüpsultan Belediyesi",
@@ -2857,7 +2872,7 @@
       ],
       "alan_adi": "eyupsultan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:fatih": {
       "belediye": "Fatih Belediyesi",
@@ -2872,7 +2887,7 @@
       ],
       "alan_adi": "fatih.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:istanbulbuyuksehir": {
       "belediye": "İstanbul Büyükşehir Belediyesi",
@@ -2899,7 +2914,7 @@
       ],
       "alan_adi": "ibb.istanbul",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:kadikoy": {
       "belediye": "Kadıköy Belediyesi",
@@ -2909,7 +2924,7 @@
       ],
       "alan_adi": "kadikoy.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:kagithane": {
       "belediye": "Kağıthane Belediyesi",
@@ -2920,7 +2935,7 @@
         "Kağıthane Belediyesi Kırkahvesi Sosyal Tesisler"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:kartal": {
       "belediye": "Kartal Belediyesi",
@@ -2928,8 +2943,11 @@
       "tesisler": [
         "Safa Tepesi Sosyal Tesisleri"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "info@kartal.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "kartal.bel.tr",
+      "kaynak_url": "https://www.kartal.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "istanbul:kucukcekmece": {
       "belediye": "Küçükçekmece Belediyesi",
@@ -2940,7 +2958,7 @@
       ],
       "alan_adi": "kucukcekmece.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:sultanbeyli": {
       "belediye": "Sultanbeyli Belediyesi",
@@ -2948,8 +2966,11 @@
       "tesisler": [
         "Sultanbeyli Gölet Parkı Sosyal Tesisi"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "belediye@sultanbeyli.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "sultanbeyli.bel.tr",
+      "kaynak_url": "https://www.sultanbeyli.bel.tr/iletisim/",
+      "son_kontrol": "2026-12-01"
     },
     "istanbul:sultangazi": {
       "belediye": "Sultangazi Belediyesi",
@@ -2959,7 +2980,7 @@
       ],
       "alan_adi": "sultangazi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:umraniye": {
       "belediye": "Ümraniye Belediyesi",
@@ -2969,7 +2990,7 @@
       ],
       "alan_adi": "umraniye.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:uskudar": {
       "belediye": "Üsküdar Belediyesi",
@@ -2980,7 +3001,7 @@
       ],
       "alan_adi": "uskudar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "istanbul:zeytinburnu": {
       "belediye": "Zeytinburnu Belediyesi",
@@ -2990,7 +3011,7 @@
       ],
       "alan_adi": "zeytinburnu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "izmir:balcova": {
       "belediye": "Balçova Belediyesi",
@@ -3001,7 +3022,7 @@
       "alan_adi": "balcova.bel.tr",
       "eposta": "info@balcova.bel.tr",
       "kaynak_url": "https://www.balcova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:bayrakli": {
       "belediye": "Bayraklı Belediyesi",
@@ -3012,7 +3033,7 @@
       "alan_adi": "bayrakli.bel.tr",
       "eposta": "iletisim@bayrakli.bel.tr",
       "kaynak_url": "https://bayrakli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:bergama": {
       "belediye": "Bergama Belediyesi",
@@ -3023,7 +3044,7 @@
       "alan_adi": "bergama.bel.tr",
       "eposta": "info@bergama.bel.tr",
       "kaynak_url": "https://bergama.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:bornova": {
       "belediye": "Bornova Belediyesi",
@@ -3034,7 +3055,7 @@
       ],
       "alan_adi": "bornova.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "izmir:buca": {
       "belediye": "Buca Belediyesi",
@@ -3043,8 +3064,10 @@
         "Buca Kent Lokantaları"
       ],
       "alan_adi": "buca.bel.tr",
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "info@buca.bel.tr",
+      "son_deneme": "2026-10-09",
+      "kaynak_url": "https://buca.bel.tr/tr",
+      "son_kontrol": "2026-12-01"
     },
     "izmir:cesme": {
       "belediye": "Çeşme Belediyesi",
@@ -3056,7 +3079,7 @@
       "alan_adi": "cesme.bel.tr",
       "eposta": "info@cesme.bel.tr",
       "kaynak_url": "https://www.cesme.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:cigli": {
       "belediye": "Çiğli Belediyesi",
@@ -3067,7 +3090,7 @@
       "alan_adi": "cigli.bel.tr",
       "eposta": "halklailiskiler@cigli.bel.tr",
       "kaynak_url": "https://cigli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:dikili": {
       "belediye": "Dikili Belediyesi",
@@ -3076,7 +3099,7 @@
         "Dikili Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "izmir:foca": {
       "belediye": "Foça Belediyesi",
@@ -3086,7 +3109,7 @@
       ],
       "alan_adi": "foca.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "izmir:izmirbuyuksehir": {
       "belediye": "İzmir Büyükşehir Belediyesi",
@@ -3104,7 +3127,7 @@
       ],
       "alan_adi": "izmir.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "izmir:karsiyaka": {
       "belediye": "Karşıyaka Belediyesi",
@@ -3117,7 +3140,7 @@
       "alan_adi": "karsiyaka.bel.tr",
       "eposta": "info@karsiyaka.bel.tr",
       "kaynak_url": "https://karsiyaka.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "izmir:konak": {
       "belediye": "Konak Belediyesi",
@@ -3128,7 +3151,8 @@
       "alan_adi": "konak.bel.tr",
       "eposta": "konak@konak.bel.tr",
       "kaynak_url": "https://konak.bel.tr/tr/iletisim-bilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "izmir:seferihisar": {
       "belediye": "Seferihisar Belediyesi",
@@ -3139,7 +3163,7 @@
       "alan_adi": "seferihisar.bel.tr",
       "eposta": "ozelkalem@seferihisar.bel.tr",
       "kaynak_url": "https://seferihisar.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:afsin": {
       "belediye": "Afşin Belediyesi",
@@ -3150,7 +3174,7 @@
       "alan_adi": "afsin.bel.tr",
       "eposta": "info@afsin.bel.tr",
       "kaynak_url": "https://afsin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:andirin": {
       "belediye": "Andırın Belediyesi",
@@ -3161,7 +3185,7 @@
       "alan_adi": "andirin.bel.tr",
       "eposta": "andirinbelediyesi@andirin.bel.tr",
       "kaynak_url": "https://www.andirin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:caglayancerit": {
       "belediye": "Çağlayancerit Belediyesi",
@@ -3171,7 +3195,7 @@
       ],
       "alan_adi": "caglayancerit.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kahramanmaras:elbistan": {
       "belediye": "Elbistan Belediyesi",
@@ -3182,7 +3206,7 @@
       "alan_adi": "elbistan.bel.tr",
       "eposta": "info@elbistan.bel.tr",
       "kaynak_url": "https://elbistan.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:goksun": {
       "belediye": "Göksun Belediyesi",
@@ -3193,7 +3217,7 @@
       "alan_adi": "goksun.bel.tr",
       "eposta": "iletisim@goksun.bel.tr",
       "kaynak_url": "https://goksun.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:kahramanmarasbuyuksehir": {
       "belediye": "Kahramanmaraş Büyükşehir Belediyesi",
@@ -3209,7 +3233,7 @@
       ],
       "alan_adi": "kahramanmaras.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kahramanmaras:onikisubat": {
       "belediye": "Onikişubat Belediyesi",
@@ -3220,7 +3244,7 @@
       "alan_adi": "onikisubat.bel.tr",
       "eposta": "info@onikisubat.bel.tr",
       "kaynak_url": "https://onikisubat.bel.tr/Iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kahramanmaras:pazarcik": {
       "belediye": "Pazarcık Belediyesi",
@@ -3231,7 +3255,7 @@
       "alan_adi": "pazarcik.bel.tr",
       "eposta": "belediye@pazarcik.bel.tr",
       "kaynak_url": "https://pazarcik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "karabuk:eskipazar": {
       "belediye": "Eskipazar Belediyesi",
@@ -3241,7 +3265,7 @@
       ],
       "alan_adi": "eskipazar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "karabuk:karabuk": {
       "belediye": "Karabük Belediyesi",
@@ -3255,7 +3279,7 @@
       ],
       "alan_adi": "karabuk.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "karabuk:safranbolu": {
       "belediye": "Safranbolu Belediyesi",
@@ -3269,7 +3293,7 @@
       "alan_adi": "safranbolu.bel.tr",
       "eposta": "belediye@safranbolu.bel.tr",
       "kaynak_url": "https://safranbolu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "karabuk:yenice": {
       "belediye": "Yenice Belediyesi",
@@ -3279,7 +3303,7 @@
       ],
       "alan_adi": "yenice.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "karaman:ayranci": {
       "belediye": "Ayrancı Belediyesi",
@@ -3290,7 +3314,7 @@
       "alan_adi": "ayranci.bel.tr",
       "eposta": "bilgi@ayranci.bel.tr",
       "kaynak_url": "https://ayranci.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "karaman:ermenek": {
       "belediye": "Ermenek Belediyesi",
@@ -3301,7 +3325,7 @@
       ],
       "alan_adi": "ermenek.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "karaman:karaman": {
       "belediye": "Karaman Belediyesi",
@@ -3316,7 +3340,7 @@
       ],
       "alan_adi": "karaman.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "karaman:sariveliler": {
       "belediye": "Sarıveliler Belediyesi",
@@ -3327,7 +3351,7 @@
       ],
       "alan_adi": "sariveliler.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kars:akyaka": {
       "belediye": "Akyaka Belediyesi",
@@ -3336,7 +3360,7 @@
         "Akyaka Sosyal Tesisleri Restoranı"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kars:digor": {
       "belediye": "Digor Belediyesi",
@@ -3345,7 +3369,7 @@
         "Digor Mesire Alanı Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kars:kagizman": {
       "belediye": "Kağızman Belediyesi",
@@ -3356,7 +3380,7 @@
       "alan_adi": "kagizman.bel.tr",
       "eposta": "info@kagizman.bel.tr",
       "kaynak_url": "http://kagizman.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kars:kars": {
       "belediye": "Kars Belediyesi",
@@ -3370,7 +3394,7 @@
       "alan_adi": "kars.bel.tr",
       "eposta": "kars@kars.bel.tr",
       "kaynak_url": "https://kars.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kars:sarikamis": {
       "belediye": "Sarıkamış Belediyesi",
@@ -3381,7 +3405,7 @@
       "alan_adi": "sarikamis.bel.tr",
       "eposta": "bilgi@sarikamis.bel.tr",
       "kaynak_url": "https://sarikamis.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kars:selim": {
       "belediye": "Selim Belediyesi",
@@ -3390,7 +3414,7 @@
         "Selim Ata Sporları Turizm Destinasyon Merkezi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kastamonu:abana": {
       "belediye": "Abana Belediyesi",
@@ -3401,7 +3425,7 @@
       "alan_adi": "abana.bel.tr",
       "eposta": "info@abana.bel.tr",
       "kaynak_url": "https://abana.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:azdavay": {
       "belediye": "Azdavay Belediyesi",
@@ -3411,7 +3435,7 @@
       ],
       "alan_adi": "azdavay.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kastamonu:cide": {
       "belediye": "Cide Belediyesi",
@@ -3423,7 +3447,7 @@
       "alan_adi": "cide.bel.tr",
       "eposta": "info@cide.bel.tr",
       "kaynak_url": "https://cide.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:daday": {
       "belediye": "Daday Belediyesi",
@@ -3434,7 +3458,7 @@
       "alan_adi": "daday.bel.tr",
       "eposta": "info@daday.bel.tr",
       "kaynak_url": "https://www.daday.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:inebolu": {
       "belediye": "İnebolu Belediyesi",
@@ -3445,7 +3469,7 @@
       "alan_adi": "inebolu.bel.tr",
       "eposta": "info@inebolu.bel.tr",
       "kaynak_url": "https://www.inebolu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:kastamonu": {
       "belediye": "Kastamonu Belediyesi",
@@ -3459,7 +3483,7 @@
       ],
       "alan_adi": "kastamonu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kastamonu:kure": {
       "belediye": "Küre Belediyesi",
@@ -3470,7 +3494,7 @@
       "alan_adi": "kure.bel.tr",
       "eposta": "bilgi@kure.bel.tr",
       "kaynak_url": "https://kure.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:pinarbasi": {
       "belediye": "Pınarbaşı Belediyesi",
@@ -3482,7 +3506,7 @@
       "alan_adi": "pinarbasi.bel.tr",
       "eposta": "bilgi@pinarbasi.bel.tr",
       "kaynak_url": "https://pinarbasi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kastamonu:taskopru": {
       "belediye": "Taşköprü Belediyesi",
@@ -3491,7 +3515,7 @@
         "Taşköprü Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kastamonu:tosya": {
       "belediye": "Tosya Belediyesi",
@@ -3502,7 +3526,7 @@
       "alan_adi": "tosya.bel.tr",
       "eposta": "info@tosya.bel.tr",
       "kaynak_url": "https://tosya.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:bunyan": {
       "belediye": "Bünyan Belediyesi",
@@ -3513,7 +3537,7 @@
       "alan_adi": "bunyan.bel.tr",
       "eposta": "info@bunyan.bel.tr",
       "kaynak_url": "https://bunyan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:develi": {
       "belediye": "Develi Belediyesi",
@@ -3524,7 +3548,7 @@
       "alan_adi": "develi.bel.tr",
       "eposta": "info@develi.bel.tr",
       "kaynak_url": "https://www.develi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:hacilar": {
       "belediye": "Hacılar Belediyesi",
@@ -3536,7 +3560,7 @@
       "alan_adi": "hacilar.bel.tr",
       "eposta": "bilgi@hacilar.bel.tr",
       "kaynak_url": "https://hacilar.bel.tr/sayfa/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:incesu": {
       "belediye": "İncesu Belediyesi",
@@ -3547,7 +3571,7 @@
       "alan_adi": "incesu.bel.tr",
       "eposta": "info@incesu.bel.tr",
       "kaynak_url": "https://www.incesu.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:kayseribuyuksehir": {
       "belediye": "Kayseri Büyükşehir Belediyesi",
@@ -3570,7 +3594,7 @@
       ],
       "alan_adi": "kayseri.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kayseri:kocasinan": {
       "belediye": "Kocasinan Belediyesi",
@@ -3585,7 +3609,7 @@
       "alan_adi": "kocasinan.bel.tr",
       "eposta": "info@kocasinan.bel.tr",
       "kaynak_url": "https://kocasinan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:melikgazi": {
       "belediye": "Melikgazi Belediyesi",
@@ -3606,7 +3630,7 @@
       ],
       "alan_adi": "melikgazi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kayseri:talas": {
       "belediye": "Talas Belediyesi",
@@ -3625,7 +3649,7 @@
       "alan_adi": "talas.bel.tr",
       "eposta": "beyazmasa@talas.bel.tr",
       "kaynak_url": "https://talas.bel.tr/tr/iletisim/adres-bilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kayseri:yahyali": {
       "belediye": "Yahyalı Belediyesi",
@@ -3636,7 +3660,7 @@
       "alan_adi": "yahyali.bel.tr",
       "eposta": "basin@yahyali.bel.tr",
       "kaynak_url": "https://www.yahyali.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kibris:gazimagusa": {
       "belediye": "Gazimağusa Belediyesi",
@@ -3646,7 +3670,7 @@
         "Kapalı Maraş Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kibris:girne": {
       "belediye": "Girne Belediyesi",
@@ -3656,7 +3680,7 @@
         "Beylerbeyi (Bellapais) Köy Konağı"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kibris:guzelyurt": {
       "belediye": "Güzelyurt Belediyesi",
@@ -3667,7 +3691,7 @@
       "alan_adi": "guzelyurt.bel.tr",
       "eposta": "info@guzelyurt.bel.tr",
       "kaynak_url": "https://guzelyurt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kibris:iskele": {
       "belediye": "İskele Belediyesi",
@@ -3676,7 +3700,7 @@
         "Makenzi Halk Plajı Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kibris:lefke": {
       "belediye": "Lefke Belediyesi",
@@ -3685,7 +3709,7 @@
         "Gemikonağı Sahil Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kibris:turk": {
       "belediye": "Türk Belediyesi",
@@ -3694,7 +3718,7 @@
         "Lefkoşa Belediye Pazarı (Bandabuliya) Kafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kilis:kilis": {
       "belediye": "Kilis Belediyesi",
@@ -3708,7 +3732,8 @@
         "Kilis Belediyesi Sosyal Tesisleri (Oylum Köyü)"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01",
+      "alan_adi": "kilis.bel.tr"
     },
     "kilis:musabeyli": {
       "belediye": "Musabeyli Belediyesi",
@@ -3719,7 +3744,7 @@
       "alan_adi": "musabeyli.bel.tr",
       "eposta": "info@musabeyli.bel.tr",
       "kaynak_url": "https://musabeyli.bel.tr/sayfa/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kilis:polateli": {
       "belediye": "Polateli Belediyesi",
@@ -3728,7 +3753,7 @@
         "Polateli Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirikkale:bahsili": {
       "belediye": "Bahşılı Belediyesi",
@@ -3737,7 +3762,7 @@
         "Bahşılı Belediyesi Çadır Düğün Salonu ve Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirikkale:baliseyh": {
       "belediye": "Balışeyh Belediyesi",
@@ -3748,7 +3773,7 @@
       "alan_adi": "baliseyh.bel.tr",
       "eposta": "belediye@baliseyh.bel.tr",
       "kaynak_url": "http://baliseyh.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirikkale:delice": {
       "belediye": "Delice Belediyesi",
@@ -3759,7 +3784,7 @@
       "alan_adi": "delice.bel.tr",
       "eposta": "bilgi@delice.bel.tr",
       "kaynak_url": "https://delice.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirikkale:keskin": {
       "belediye": "Keskin Belediyesi",
@@ -3770,7 +3795,7 @@
       "alan_adi": "keskin.bel.tr",
       "eposta": "iletisim@keskin.bel.tr",
       "kaynak_url": "https://www.keskin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirikkale:kirikkale": {
       "belediye": "Kırıkkale Belediyesi",
@@ -3785,7 +3810,7 @@
       "alan_adi": "kirikkale.bel.tr",
       "eposta": "info@kirikkale.bel.tr",
       "kaynak_url": "https://kirikkale.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirikkale:yahsihan": {
       "belediye": "Yahşihan Belediyesi",
@@ -3796,7 +3821,7 @@
       "alan_adi": "yahsihan.bel.tr",
       "eposta": "info@yahsihan.bel.tr",
       "kaynak_url": "https://yahsihan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirklareli:babaeski": {
       "belediye": "Babaeski Belediyesi",
@@ -3807,7 +3832,7 @@
       "alan_adi": "babaeski.bel.tr",
       "eposta": "info@babaeski.bel.tr",
       "kaynak_url": "https://babaeski.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirklareli:cakilli": {
       "belediye": "Çakıllı Belediyesi",
@@ -3817,7 +3842,7 @@
       ],
       "alan_adi": "cakilli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirklareli:demirkoy": {
       "belediye": "Demirköy Belediyesi",
@@ -3828,7 +3853,7 @@
       "alan_adi": "demirkoy.bel.tr",
       "eposta": "belediye@demirkoy.bel.tr",
       "kaynak_url": "https://www.demirkoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirklareli:kirklareli": {
       "belediye": "Kırklareli Belediyesi",
@@ -3841,7 +3866,7 @@
       "alan_adi": "kirklareli.bel.tr",
       "eposta": "iletisim@kirklareli.bel.tr",
       "kaynak_url": "https://kirklareli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirklareli:luleburgaz": {
       "belediye": "Lüleburgaz Belediyesi",
@@ -3852,7 +3877,8 @@
       "alan_adi": "luleburgaz.bel.tr",
       "eposta": "info@luleburgaz.bel.tr",
       "kaynak_url": "https://luleburgaz.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "kirklareli:pinarhisar": {
       "belediye": "Pınarhisar Belediyesi",
@@ -3863,7 +3889,7 @@
       "alan_adi": "pinarhisar.bel.tr",
       "eposta": "belediye@pinarhisar.bel.tr",
       "kaynak_url": "https://www.pinarhisar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirklareli:vize": {
       "belediye": "Vize Belediyesi",
@@ -3874,7 +3900,7 @@
       "alan_adi": "vize.bel.tr",
       "eposta": "belediye@vize.bel.tr",
       "kaynak_url": "https://vize.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirsehir:akpinar": {
       "belediye": "Akpınar Belediyesi",
@@ -3883,7 +3909,7 @@
         "Akpınar Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirsehir:boztepe": {
       "belediye": "Boztepe Belediyesi",
@@ -3893,7 +3919,7 @@
       ],
       "alan_adi": "boztepe.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirsehir:cicekdagi": {
       "belediye": "Çiçekdağı Belediyesi",
@@ -3902,7 +3928,7 @@
         "Çiçekdağı Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kirsehir:kaman": {
       "belediye": "Kaman Belediyesi",
@@ -3914,7 +3940,7 @@
       "alan_adi": "kaman.bel.tr",
       "eposta": "bilgi@kaman.bel.tr",
       "kaynak_url": "https://kaman.bel.tr/Home/Iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirsehir:kirsehir": {
       "belediye": "Kırşehir Belediyesi",
@@ -3931,7 +3957,7 @@
       "alan_adi": "kirsehir.bel.tr",
       "eposta": "bilgi@kirsehir.bel.tr",
       "kaynak_url": "https://www.kirsehir.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kirsehir:mucur": {
       "belediye": "Mucur Belediyesi",
@@ -3942,7 +3968,7 @@
       "alan_adi": "mucur.bel.tr",
       "eposta": "mucur@mucur.bel.tr",
       "kaynak_url": "https://mucur.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:basiskele": {
       "belediye": "Başiskele Belediyesi",
@@ -3952,7 +3978,7 @@
       ],
       "alan_adi": "basiskele.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kocaeli:cayirova": {
       "belediye": "Çayırova Belediyesi",
@@ -3963,7 +3989,7 @@
       "alan_adi": "cayirova.bel.tr",
       "eposta": "iletisim@cayirova.bel.tr",
       "kaynak_url": "https://cayirova.bel.tr/iletisim-bilgileri",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:darica": {
       "belediye": "Darıca Belediyesi",
@@ -3974,8 +4000,10 @@
         "Darıca Belediyesi Hilal Bahçe Cafe"
       ],
       "alan_adi": "darica.bel.tr",
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "basin@darica.bel.tr",
+      "son_deneme": "2026-10-09",
+      "kaynak_url": "https://darica.bel.tr/iletisim",
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:derince": {
       "belediye": "Derince Belediyesi",
@@ -3983,8 +4011,11 @@
       "tesisler": [
         "Derince Belediyesi Sosyal Tesisi"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "bilgi@derince.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "derince.bel.tr",
+      "kaynak_url": "https://derince.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:dilovasi": {
       "belediye": "Dilovası Belediyesi",
@@ -3994,7 +4025,7 @@
       ],
       "alan_adi": "dilovasi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kocaeli:gebze": {
       "belediye": "Gebze Belediyesi",
@@ -4005,7 +4036,7 @@
       "alan_adi": "gebze.bel.tr",
       "eposta": "gebze@gebze.bel.tr",
       "kaynak_url": "https://www.gebze.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:golcuk": {
       "belediye": "Gölcük Belediyesi",
@@ -4018,7 +4049,7 @@
       "alan_adi": "golcuk.bel.tr",
       "eposta": "bilgi@golcuk.bel.tr",
       "kaynak_url": "https://golcuk.bel.tr/Default",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:izmit": {
       "belediye": "İzmit Belediyesi",
@@ -4030,7 +4061,7 @@
       ],
       "alan_adi": "izmit.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kocaeli:karamursel": {
       "belediye": "Karamürsel Belediyesi",
@@ -4042,7 +4073,7 @@
       "alan_adi": "karamursel.bel.tr",
       "eposta": "info@karamursel.bel.tr",
       "kaynak_url": "https://www.karamursel.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kocaeli:kartepe": {
       "belediye": "Kartepe Belediyesi",
@@ -4051,7 +4082,7 @@
         "Kartepe Manzara Restoran"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kocaeli:kocaelibuyuksehir": {
       "belediye": "Kocaeli Büyükşehir Belediyesi",
@@ -4067,7 +4098,7 @@
       ],
       "alan_adi": "kocaeli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kocaeli:korfez": {
       "belediye": "Körfez Belediyesi",
@@ -4079,7 +4110,8 @@
       "alan_adi": "korfez.bel.tr",
       "eposta": "bilgi@korfez.bel.tr",
       "kaynak_url": "https://korfez.bel.tr/Default",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "konya:aksehir": {
       "belediye": "Akşehir Belediyesi",
@@ -4090,7 +4122,7 @@
       "alan_adi": "aksehir.bel.tr",
       "eposta": "aksehir@aksehir.bel.tr",
       "kaynak_url": "https://aksehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:altinekin": {
       "belediye": "Altınekin Belediyesi",
@@ -4101,7 +4133,7 @@
       "alan_adi": "altinekin.bel.tr",
       "eposta": "bilgi@altinekin.bel.tr",
       "kaynak_url": "https://altinekin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:beysehir": {
       "belediye": "Beyşehir Belediyesi",
@@ -4112,7 +4144,7 @@
       "alan_adi": "beysehir.bel.tr",
       "eposta": "iletisim@beysehir.bel.tr",
       "kaynak_url": "https://beysehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:cihanbeyli": {
       "belediye": "Cihanbeyli Belediyesi",
@@ -4122,8 +4154,8 @@
       ],
       "alan_adi": "cihanbeyli.bel.tr",
       "eposta": "bilgi@cihanbeyli.bel.tr",
-      "kaynak_url": "https://www.cihanbeyli.bel.tr/chbbld/yeni/index.asp",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://cihanbeyli.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "konya:cumra": {
       "belediye": "Çumra Belediyesi",
@@ -4134,7 +4166,7 @@
       "alan_adi": "cumra.bel.tr",
       "eposta": "bilgi@cumra.bel.tr",
       "kaynak_url": "https://cumra.bel.tr/Icerik/iletisim&.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:derbent": {
       "belediye": "Derbent Belediyesi",
@@ -4145,7 +4177,7 @@
       "alan_adi": "derbent.bel.tr",
       "eposta": "bilgi@derbent.bel.tr",
       "kaynak_url": "https://derbent.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:eregli": {
       "belediye": "Ereğli Belediyesi",
@@ -4155,8 +4187,8 @@
       ],
       "alan_adi": "eregli.bel.tr",
       "eposta": "bilgi@eregli.bel.tr",
-      "kaynak_url": "https://eregli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.eregli.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "konya:ilgin": {
       "belediye": "Ilgın Belediyesi",
@@ -4167,7 +4199,8 @@
       "alan_adi": "ilgin.bel.tr",
       "eposta": "info@ilgin.bel.tr",
       "kaynak_url": "https://ilgin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "konya:kadinhani": {
       "belediye": "Kadınhanı Belediyesi",
@@ -4178,7 +4211,7 @@
       "alan_adi": "kadinhani.bel.tr",
       "eposta": "bilgi@kadinhani.bel.tr",
       "kaynak_url": "https://www.kadinhani.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:karapinar": {
       "belediye": "Karapınar Belediyesi",
@@ -4189,7 +4222,7 @@
       "alan_adi": "karapinar.bel.tr",
       "eposta": "bilgi@karapinar.bel.tr",
       "kaynak_url": "https://karapinar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:karatay": {
       "belediye": "Karatay Belediyesi",
@@ -4204,7 +4237,7 @@
       "alan_adi": "karatay.bel.tr",
       "eposta": "iletisim@karatay.bel.tr",
       "kaynak_url": "https://karatay.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:konyabuyuksehir": {
       "belediye": "Konya Büyükşehir Belediyesi",
@@ -4218,7 +4251,7 @@
       ],
       "alan_adi": "konya.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "konya:kulu": {
       "belediye": "Kulu Belediyesi",
@@ -4229,7 +4262,7 @@
       "alan_adi": "kulu.bel.tr",
       "eposta": "bilgi@kulu.bel.tr",
       "kaynak_url": "https://kulu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:meram": {
       "belediye": "Meram Belediyesi",
@@ -4246,7 +4279,7 @@
       ],
       "alan_adi": "meram.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "konya:selcuklu": {
       "belediye": "Selçuklu Belediyesi",
@@ -4261,7 +4294,7 @@
       "alan_adi": "selcuklu.bel.tr",
       "eposta": "belediye@selcuklu.bel.tr",
       "kaynak_url": "https://selcuklu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "konya:seydisehir": {
       "belediye": "Seydişehir Belediyesi",
@@ -4272,7 +4305,7 @@
       "alan_adi": "seydisehir.bel.tr",
       "eposta": "bilgi@seydisehir.bel.tr",
       "kaynak_url": "https://seydisehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:altintas": {
       "belediye": "Altıntaş Belediyesi",
@@ -4283,7 +4316,7 @@
       "alan_adi": "altintas.bel.tr",
       "eposta": "bilgi@altintas.bel.tr",
       "kaynak_url": "https://altintas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:aslanapa": {
       "belediye": "Aslanapa Belediyesi",
@@ -4294,7 +4327,7 @@
       "alan_adi": "aslanapa.bel.tr",
       "eposta": "bilgi@aslanapa.bel.tr",
       "kaynak_url": "https://aslanapa.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:cavdarhisar": {
       "belediye": "Çavdarhisar Belediyesi",
@@ -4305,7 +4338,7 @@
       "alan_adi": "cavdarhisar.bel.tr",
       "eposta": "cavdarhisar@cavdarhisar.bel.tr",
       "kaynak_url": "https://cavdarhisar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:domanic": {
       "belediye": "Domaniç Belediyesi",
@@ -4316,7 +4349,7 @@
       "alan_adi": "domanic.bel.tr",
       "eposta": "belediye@domanic.bel.tr",
       "kaynak_url": "https://domanic.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:dumlupinar": {
       "belediye": "Dumlupınar Belediyesi",
@@ -4325,8 +4358,10 @@
         "Dumlupınar Belediyesi Sosyal Tesisi"
       ],
       "alan_adi": "dumlupinar.bel.tr",
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "info@dumlupinar.bel.tr",
+      "son_deneme": "2026-10-09",
+      "kaynak_url": "https://dumlupinar.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:emet": {
       "belediye": "Emet Belediyesi",
@@ -4337,7 +4372,7 @@
       "alan_adi": "emet.bel.tr",
       "eposta": "info@emet.bel.tr",
       "kaynak_url": "https://www.emet.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:gediz": {
       "belediye": "Gediz Belediyesi",
@@ -4349,7 +4384,7 @@
       "alan_adi": "gediz.bel.tr",
       "eposta": "info@gediz.bel.tr",
       "kaynak_url": "https://gediz.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:hisarcik": {
       "belediye": "Hisarcık Belediyesi",
@@ -4360,7 +4395,7 @@
       "alan_adi": "hisarcik.bel.tr",
       "eposta": "info@hisarcik.bel.tr",
       "kaynak_url": "https://hisarcik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:kutahya": {
       "belediye": "Kütahya Belediyesi",
@@ -4377,7 +4412,7 @@
       ],
       "alan_adi": "kutahya.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kutahya:pazarlar": {
       "belediye": "Pazarlar Belediyesi",
@@ -4388,7 +4423,7 @@
       "alan_adi": "pazarlar.bel.tr",
       "eposta": "info@pazarlar.bel.tr",
       "kaynak_url": "https://pazarlar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:saphane": {
       "belediye": "Şaphane Belediyesi",
@@ -4398,7 +4433,7 @@
       ],
       "alan_adi": "saphane.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "kutahya:simav": {
       "belediye": "Simav Belediyesi",
@@ -4409,7 +4444,7 @@
       "alan_adi": "simav.bel.tr",
       "eposta": "info@simav.bel.tr",
       "kaynak_url": "https://www.simav.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "kutahya:tavsanli": {
       "belediye": "Tavşanlı Belediyesi",
@@ -4421,7 +4456,7 @@
       "alan_adi": "tavsanli.bel.tr",
       "eposta": "iletisim@tavsanli.bel.tr",
       "kaynak_url": "https://www.tavsanli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:akcadag": {
       "belediye": "Akçadağ Belediyesi",
@@ -4433,7 +4468,7 @@
       "alan_adi": "akcadag.bel.tr",
       "eposta": "info@akcadag.bel.tr",
       "kaynak_url": "https://akcadag.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:arapgir": {
       "belediye": "Arapgir Belediyesi",
@@ -4444,7 +4479,7 @@
       "alan_adi": "arapgir.bel.tr",
       "eposta": "info@arapgir.bel.tr",
       "kaynak_url": "https://arapgir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:arguvan": {
       "belediye": "Arguvan Belediyesi",
@@ -4454,7 +4489,7 @@
       ],
       "alan_adi": "arguvan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "malatya:battalgazi": {
       "belediye": "Battalgazi Belediyesi",
@@ -4467,7 +4502,7 @@
       "alan_adi": "battalgazi.bel.tr",
       "eposta": "bilgi@battalgazi.bel.tr",
       "kaynak_url": "https://www.battalgazi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:darende": {
       "belediye": "Darende Belediyesi",
@@ -4479,7 +4514,7 @@
       "alan_adi": "darende.bel.tr",
       "eposta": "info@darende.bel.tr",
       "kaynak_url": "https://darende.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:dogansehir": {
       "belediye": "Doğanşehir Belediyesi",
@@ -4490,7 +4525,7 @@
       "alan_adi": "dogansehir.bel.tr",
       "eposta": "info@dogansehir.bel.tr",
       "kaynak_url": "https://dogansehir.bel.tr/bize-ulasin",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:doganyol": {
       "belediye": "Doğanyol Belediyesi",
@@ -4500,7 +4535,7 @@
       ],
       "alan_adi": "doganyol.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "malatya:hekimhan": {
       "belediye": "Hekimhan Belediyesi",
@@ -4510,7 +4545,7 @@
       ],
       "alan_adi": "hekimhan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "malatya:kale": {
       "belediye": "Kale Belediyesi",
@@ -4521,7 +4556,7 @@
       "alan_adi": "kale.bel.tr",
       "eposta": "info@kale.bel.tr",
       "kaynak_url": "https://www.kale.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:kuluncak": {
       "belediye": "Kuluncak Belediyesi",
@@ -4532,7 +4567,7 @@
       "alan_adi": "kuluncak.bel.tr",
       "eposta": "info@kuluncak.bel.tr",
       "kaynak_url": "https://kuluncak.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:malatyabuyuksehir": {
       "belediye": "Malatya Büyükşehir Belediyesi",
@@ -4549,7 +4584,8 @@
       "alan_adi": "malatya.bel.tr",
       "eposta": "info@malatya.bel.tr",
       "kaynak_url": "https://malatya.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "malatya:puturge": {
       "belediye": "Pütürge Belediyesi",
@@ -4559,7 +4595,7 @@
       ],
       "alan_adi": "puturge.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "malatya:yazihan": {
       "belediye": "Yazıhan Belediyesi",
@@ -4570,7 +4606,7 @@
       "alan_adi": "yazihan.bel.tr",
       "eposta": "info@yazihan.bel.tr",
       "kaynak_url": "https://yazihan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "malatya:yesilyurt": {
       "belediye": "Yeşilyurt Belediyesi",
@@ -4583,7 +4619,7 @@
       "alan_adi": "yesilyurt.bel.tr",
       "eposta": "info@yesilyurt.bel.tr",
       "kaynak_url": "https://yesilyurt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:ahmetli": {
       "belediye": "Ahmetli Belediyesi",
@@ -4594,7 +4630,7 @@
       "alan_adi": "ahmetli.bel.tr",
       "eposta": "iletisim@ahmetli.bel.tr",
       "kaynak_url": "https://ahmetli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:akhisar": {
       "belediye": "Akhisar Belediyesi",
@@ -4604,7 +4640,7 @@
       ],
       "alan_adi": "akhisar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "manisa:alasehir": {
       "belediye": "Alaşehir Belediyesi",
@@ -4614,7 +4650,7 @@
       ],
       "alan_adi": "alasehir.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "manisa:demirci": {
       "belediye": "Demirci Belediyesi",
@@ -4623,7 +4659,7 @@
         "Demirci Belediyesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "manisa:golmarmara": {
       "belediye": "Gölmarmara Belediyesi",
@@ -4634,7 +4670,7 @@
       "alan_adi": "golmarmara.bel.tr",
       "eposta": "info@golmarmara.bel.tr",
       "kaynak_url": "https://www.golmarmara.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:gordes": {
       "belediye": "Gördes Belediyesi",
@@ -4645,7 +4681,7 @@
       "alan_adi": "gordes.bel.tr",
       "eposta": "iletisim@gordes.bel.tr",
       "kaynak_url": "https://gordes.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:kirkagac": {
       "belediye": "Kırkağaç Belediyesi",
@@ -4656,7 +4692,8 @@
       "alan_adi": "kirkagac.bel.tr",
       "eposta": "bilgi@kirkagac.bel.tr",
       "kaynak_url": "https://kirkagac.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "manisa:kula": {
       "belediye": "Kula Belediyesi",
@@ -4667,7 +4704,7 @@
       "alan_adi": "kula.bel.tr",
       "eposta": "info@kula.bel.tr",
       "kaynak_url": "https://www.kula.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:manisabuyuksehir": {
       "belediye": "Manisa Büyükşehir Belediyesi",
@@ -4680,8 +4717,8 @@
       ],
       "alan_adi": "manisa.bel.tr",
       "eposta": "iletisim@manisa.bel.tr",
-      "kaynak_url": "https://manisa.bel.tr/Iletisim/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.manisa.bel.tr/Iletisim/",
+      "son_kontrol": "2026-12-01"
     },
     "manisa:salihli": {
       "belediye": "Salihli Belediyesi",
@@ -4693,7 +4730,7 @@
       "alan_adi": "salihli.bel.tr",
       "eposta": "info@salihli.bel.tr",
       "kaynak_url": "https://www.salihli.bel.tr/Iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:sarigol": {
       "belediye": "Sarıgöl Belediyesi",
@@ -4704,7 +4741,8 @@
       "alan_adi": "sarigol.bel.tr",
       "eposta": "info@sarigol.bel.tr",
       "kaynak_url": "https://sarigol.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "manisa:saruhanli": {
       "belediye": "Saruhanlı Belediyesi",
@@ -4715,7 +4753,7 @@
       "alan_adi": "saruhanli.bel.tr",
       "eposta": "info@saruhanli.bel.tr",
       "kaynak_url": "https://saruhanli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:sehzadeler": {
       "belediye": "Şehzadeler Belediyesi",
@@ -4727,7 +4765,7 @@
       "alan_adi": "sehzadeler.bel.tr",
       "eposta": "bilgi.edinme@sehzadeler.bel.tr",
       "kaynak_url": "https://sehzadeler.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:soma": {
       "belediye": "Soma Belediyesi",
@@ -4738,7 +4776,7 @@
       "alan_adi": "soma.bel.tr",
       "eposta": "bilgi@soma.bel.tr",
       "kaynak_url": "https://soma.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:turgutlu": {
       "belediye": "Turgutlu Belediyesi",
@@ -4749,7 +4787,7 @@
       "alan_adi": "turgutlu.bel.tr",
       "eposta": "iletisim@turgutlu.bel.tr",
       "kaynak_url": "https://www.turgutlu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "manisa:yunusemre": {
       "belediye": "Yunusemre Belediyesi",
@@ -4762,7 +4800,7 @@
       "alan_adi": "yunusemre.bel.tr",
       "eposta": "bilgi@yunusemre.bel.tr",
       "kaynak_url": "https://yunusemre.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:artuklu": {
       "belediye": "Artuklu Belediyesi",
@@ -4774,8 +4812,8 @@
       ],
       "alan_adi": "artuklu.bel.tr",
       "eposta": "basin@artuklu.bel.tr",
-      "kaynak_url": "https://artuklu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.artuklu.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "mardin:dargecit": {
       "belediye": "Dargeçit Belediyesi",
@@ -4786,7 +4824,7 @@
       "alan_adi": "dargecit.bel.tr",
       "eposta": "info@dargecit.bel.tr",
       "kaynak_url": "https://dargecit.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:derik": {
       "belediye": "Derik Belediyesi",
@@ -4796,7 +4834,7 @@
       ],
       "alan_adi": "derik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mardin:kiziltepe": {
       "belediye": "Kızıltepe Belediyesi",
@@ -4807,7 +4845,8 @@
       "alan_adi": "kiziltepe.bel.tr",
       "eposta": "info@kiziltepe.bel.tr",
       "kaynak_url": "https://kiziltepe.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "mardin:mardinbuyuksehir": {
       "belediye": "Mardin Büyükşehir Belediyesi",
@@ -4818,7 +4857,7 @@
       "alan_adi": "mardin.bel.tr",
       "eposta": "info@mardin.bel.tr",
       "kaynak_url": "https://mardin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:mazidagi": {
       "belediye": "Mazıdağı Belediyesi",
@@ -4829,7 +4868,7 @@
       "alan_adi": "mazidagi.bel.tr",
       "eposta": "basin@mazidagi.bel.tr",
       "kaynak_url": "https://mazidagi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:midyat": {
       "belediye": "Midyat Belediyesi",
@@ -4839,7 +4878,7 @@
       ],
       "alan_adi": "midyat.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mardin:nusaybin": {
       "belediye": "Nusaybin Belediyesi",
@@ -4851,7 +4890,7 @@
       "alan_adi": "nusaybin.bel.tr",
       "eposta": "info@nusaybin.bel.tr",
       "kaynak_url": "http://nusaybin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:omerli": {
       "belediye": "Ömerli Belediyesi",
@@ -4862,7 +4901,7 @@
       "alan_adi": "omerli.bel.tr",
       "eposta": "info@omerli.bel.tr",
       "kaynak_url": "http://omerli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:savur": {
       "belediye": "Savur Belediyesi",
@@ -4873,7 +4912,7 @@
       "alan_adi": "savur.bel.tr",
       "eposta": "info@savur.bel.tr",
       "kaynak_url": "https://savur.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mardin:yesilli": {
       "belediye": "Yeşilli Belediyesi",
@@ -4883,7 +4922,7 @@
       ],
       "alan_adi": "yesilli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:anamur": {
       "belediye": "Anamur Belediyesi",
@@ -4892,8 +4931,10 @@
         "Anamur Belediyesi 82 Sosyal Tesisleri"
       ],
       "alan_adi": "anamur.bel.tr",
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "bilgiedinme@anamur.bel.tr",
+      "son_deneme": "2026-10-09",
+      "kaynak_url": "https://anamur.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "mersin:aydincik": {
       "belediye": "Aydıncık Belediyesi",
@@ -4902,7 +4943,7 @@
         "AYTUR Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:bozyazi": {
       "belediye": "Bozyazı Belediyesi",
@@ -4913,7 +4954,7 @@
       "alan_adi": "bozyazi.bel.tr",
       "eposta": "info@bozyazi.bel.tr",
       "kaynak_url": "https://bozyazi.bel.tr/sayfa/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:camliyayla": {
       "belediye": "Çamlıyayla Belediyesi",
@@ -4924,7 +4965,7 @@
       "alan_adi": "camliyayla.bel.tr",
       "eposta": "bilgi@camliyayla.bel.tr",
       "kaynak_url": "https://camliyayla.bel.tr/sayfa/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:davultepe": {
       "belediye": "Davultepe Belediyesi",
@@ -4933,7 +4974,7 @@
         "Davultepe Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:erdemli": {
       "belediye": "Erdemli Belediyesi",
@@ -4944,7 +4985,7 @@
       "alan_adi": "erdemli.bel.tr",
       "eposta": "iletisim@erdemli.bel.tr",
       "kaynak_url": "https://erdemli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:gulnar": {
       "belediye": "Gülnar Belediyesi",
@@ -4955,7 +4996,7 @@
       "alan_adi": "gulnar.bel.tr",
       "eposta": "info@gulnar.bel.tr",
       "kaynak_url": "https://gulnar.bel.tr/iletisimFormu",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:mersinbuyuksehir": {
       "belediye": "Mersin Büyükşehir Belediyesi",
@@ -4969,7 +5010,7 @@
       ],
       "alan_adi": "mersin.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:mezitli": {
       "belediye": "Mezitli Belediyesi",
@@ -4981,7 +5022,7 @@
         "Mezitli Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:mut": {
       "belediye": "Mut Belediyesi",
@@ -4992,7 +5033,7 @@
       "alan_adi": "mut.bel.tr",
       "eposta": "info@mut.bel.tr",
       "kaynak_url": "https://mut.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:silifke": {
       "belediye": "Silifke Belediyesi",
@@ -5003,7 +5044,7 @@
       "alan_adi": "silifke.bel.tr",
       "eposta": "silifkebelediyesi@silifke.bel.tr",
       "kaynak_url": "https://silifke.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mersin:toroslar": {
       "belediye": "Toroslar Belediyesi",
@@ -5012,7 +5053,7 @@
         "Toroslar Belediyesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mersin:yenisehir": {
       "belediye": "Yenişehir Belediyesi",
@@ -5023,7 +5064,7 @@
       "alan_adi": "yenisehir.bel.tr",
       "eposta": "bilgi@yenisehir.bel.tr",
       "kaynak_url": "https://yenisehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:akyaka": {
       "belediye": "Akyaka Belediyesi",
@@ -5032,7 +5073,7 @@
         "Akyaka Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mugla:bodrum": {
       "belediye": "Bodrum Belediyesi",
@@ -5045,7 +5086,7 @@
       "alan_adi": "bodrum.bel.tr",
       "eposta": "info@bodrum.bel.tr",
       "kaynak_url": "https://www.bodrum.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:dalaman": {
       "belediye": "Dalaman Belediyesi",
@@ -5056,7 +5097,7 @@
       "alan_adi": "dalaman.bel.tr",
       "eposta": "info@dalaman.bel.tr",
       "kaynak_url": "https://dalaman.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:datca": {
       "belediye": "Datça Belediyesi",
@@ -5067,7 +5108,7 @@
       "alan_adi": "datca.bel.tr",
       "eposta": "info@datca.bel.tr",
       "kaynak_url": "https://datca.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:fethiye": {
       "belediye": "Fethiye Belediyesi",
@@ -5078,7 +5119,7 @@
       ],
       "alan_adi": "fethiye.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mugla:kavaklidere": {
       "belediye": "Kavaklıdere Belediyesi",
@@ -5089,7 +5130,7 @@
       "alan_adi": "kavaklidere.bel.tr",
       "eposta": "kavaklidere@kavaklidere.bel.tr",
       "kaynak_url": "https://kavaklidere.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:koycegiz": {
       "belediye": "Köyceğiz Belediyesi",
@@ -5100,7 +5141,8 @@
       "alan_adi": "koycegiz.bel.tr",
       "eposta": "info@koycegiz.bel.tr",
       "kaynak_url": "https://koycegiz.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "mugla:marmaris": {
       "belediye": "Marmaris Belediyesi",
@@ -5111,7 +5153,7 @@
       ],
       "alan_adi": "marmaris.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mugla:mentese": {
       "belediye": "Menteşe Belediyesi",
@@ -5123,7 +5165,7 @@
       "alan_adi": "mentese.bel.tr",
       "eposta": "info@mentese.bel.tr",
       "kaynak_url": "https://mentese.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:milas": {
       "belediye": "Milas Belediyesi",
@@ -5133,8 +5175,8 @@
       ],
       "alan_adi": "milas.bel.tr",
       "eposta": "info@milas.bel.tr",
-      "kaynak_url": "http://milas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://milas.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "mugla:muglabuyuksehir": {
       "belediye": "Muğla Büyükşehir Belediyesi",
@@ -5145,7 +5187,7 @@
         "Ölüdeniz Halk Plajı (Belcekız) Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mugla:seydikemer": {
       "belediye": "Seydikemer Belediyesi",
@@ -5156,7 +5198,7 @@
       "alan_adi": "seydikemer.bel.tr",
       "eposta": "bilgi@seydikemer.bel.tr",
       "kaynak_url": "https://seydikemer.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mugla:yatagan": {
       "belediye": "Yatağan Belediyesi",
@@ -5167,7 +5209,7 @@
       "alan_adi": "yatagan.bel.tr",
       "eposta": "info@yatagan.bel.tr",
       "kaynak_url": "https://www.yatagan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mus:bulanik": {
       "belediye": "Bulanık Belediyesi",
@@ -5178,7 +5220,7 @@
       ],
       "alan_adi": "bulanik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mus:haskoy": {
       "belediye": "Hasköy Belediyesi",
@@ -5189,7 +5231,7 @@
       "alan_adi": "haskoy.bel.tr",
       "eposta": "info@haskoy.bel.tr",
       "kaynak_url": "https://haskoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mus:korkut": {
       "belediye": "Korkut Belediyesi",
@@ -5200,7 +5242,7 @@
       "alan_adi": "korkut.bel.tr",
       "eposta": "info@korkut.bel.tr",
       "kaynak_url": "https://korkut.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mus:malazgirt": {
       "belediye": "Malazgirt Belediyesi",
@@ -5211,7 +5253,7 @@
       ],
       "alan_adi": "malazgirt.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "mus:mus": {
       "belediye": "Muş Belediyesi",
@@ -5228,7 +5270,7 @@
       "alan_adi": "mus.bel.tr",
       "eposta": "info@mus.bel.tr",
       "kaynak_url": "http://mus.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "mus:varto": {
       "belediye": "Varto Belediyesi",
@@ -5238,7 +5280,7 @@
       ],
       "alan_adi": "varto.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "nevsehir:avanos": {
       "belediye": "Avanos Belediyesi",
@@ -5250,7 +5292,7 @@
       "alan_adi": "avanos.bel.tr",
       "eposta": "avanos@avanos.bel.tr",
       "kaynak_url": "https://www.avanos.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:derinkuyu": {
       "belediye": "Derinkuyu Belediyesi",
@@ -5261,7 +5303,7 @@
       "alan_adi": "derinkuyu.bel.tr",
       "eposta": "derinkuyubelediyesi@derinkuyu.bel.tr",
       "kaynak_url": "https://derinkuyu.bel.tr/sayfa/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:goreme": {
       "belediye": "Göreme Belediyesi",
@@ -5272,7 +5314,7 @@
       "alan_adi": "goreme.bel.tr",
       "eposta": "belediye@goreme.bel.tr",
       "kaynak_url": "https://www.goreme.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:gulsehir": {
       "belediye": "Gülşehir Belediyesi",
@@ -5283,7 +5325,7 @@
       "alan_adi": "gulsehir.bel.tr",
       "eposta": "bilgi@gulsehir.bel.tr",
       "kaynak_url": "https://gulsehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:hacibektas": {
       "belediye": "Hacıbektaş Belediyesi",
@@ -5294,7 +5336,7 @@
       "alan_adi": "hacibektas.bel.tr",
       "eposta": "bilgi@hacibektas.bel.tr",
       "kaynak_url": "https://www.hacibektas.bel.tr/web/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:kozakli": {
       "belediye": "Kozaklı Belediyesi",
@@ -5305,7 +5347,7 @@
       "alan_adi": "kozakli.bel.tr",
       "eposta": "info@kozakli.bel.tr",
       "kaynak_url": "https://www.kozakli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:nevsehir": {
       "belediye": "Nevşehir Belediyesi",
@@ -5319,7 +5361,7 @@
       "alan_adi": "nevsehir.bel.tr",
       "eposta": "info@nevsehir.bel.tr",
       "kaynak_url": "https://nevsehir.bel.tr/nevsehir-belediyesi-iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:uchisar": {
       "belediye": "Uçhisar Belediyesi",
@@ -5330,7 +5372,7 @@
       "alan_adi": "uchisar.bel.tr",
       "eposta": "iletisim@uchisar.bel.tr",
       "kaynak_url": "https://www.uchisar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nevsehir:urgup": {
       "belediye": "Ürgüp Belediyesi",
@@ -5343,7 +5385,8 @@
       "alan_adi": "urgup.bel.tr",
       "eposta": "info@urgup.bel.tr",
       "kaynak_url": "https://urgup.bel.tr/tr",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "nigde:altunhisar": {
       "belediye": "Altunhisar Belediyesi",
@@ -5353,7 +5396,7 @@
       ],
       "alan_adi": "altunhisar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "nigde:bor": {
       "belediye": "Bor Belediyesi",
@@ -5365,7 +5408,7 @@
       "alan_adi": "bor.bel.tr",
       "eposta": "bor@bor.bel.tr",
       "kaynak_url": "http://bor.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "nigde:camardi": {
       "belediye": "Çamardı Belediyesi",
@@ -5376,7 +5419,7 @@
       ],
       "alan_adi": "camardi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "nigde:ciftlik": {
       "belediye": "Çiftlik Belediyesi",
@@ -5386,7 +5429,7 @@
       ],
       "alan_adi": "ciftlik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "nigde:nigde": {
       "belediye": "Niğde Belediyesi",
@@ -5401,7 +5444,7 @@
       ],
       "alan_adi": "nigde.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "nigde:ulukisla": {
       "belediye": "Ulukışla Belediyesi",
@@ -5411,7 +5454,7 @@
       ],
       "alan_adi": "ulukisla.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ordu:akkus": {
       "belediye": "Akkuş Belediyesi",
@@ -5422,7 +5465,7 @@
       "alan_adi": "akkus.bel.tr",
       "eposta": "akkus@akkus.bel.tr",
       "kaynak_url": "https://akkus.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:altinordu": {
       "belediye": "Altınordu Belediyesi",
@@ -5434,7 +5477,7 @@
       "alan_adi": "altinordu.bel.tr",
       "eposta": "altinordubelediyesi@altinordu.bel.tr",
       "kaynak_url": "https://altinordu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:aybasti": {
       "belediye": "Aybastı Belediyesi",
@@ -5444,8 +5487,8 @@
       ],
       "alan_adi": "aybasti.bel.tr",
       "eposta": "bilgi@aybasti.bel.tr",
-      "kaynak_url": "http://aybasti.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://aybasti.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "ordu:camas": {
       "belediye": "Çamaş Belediyesi",
@@ -5456,7 +5499,7 @@
       "alan_adi": "camas.bel.tr",
       "eposta": "bilgi@camas.bel.tr",
       "kaynak_url": "https://www.camas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:catalpinar": {
       "belediye": "Çatalpınar Belediyesi",
@@ -5467,7 +5510,7 @@
       "alan_adi": "catalpinar.bel.tr",
       "eposta": "bilgi@catalpinar.bel.tr",
       "kaynak_url": "https://catalpinar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:caybasi": {
       "belediye": "Çaybaşı Belediyesi",
@@ -5477,7 +5520,7 @@
       ],
       "alan_adi": "caybasi.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ordu:fatsa": {
       "belediye": "Fatsa Belediyesi",
@@ -5488,7 +5531,7 @@
       "alan_adi": "fatsa.bel.tr",
       "eposta": "fatsa@fatsa.bel.tr",
       "kaynak_url": "https://fatsa.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:golkoy": {
       "belediye": "Gölköy Belediyesi",
@@ -5499,7 +5542,8 @@
       "alan_adi": "golkoy.bel.tr",
       "eposta": "iletisim@golkoy.bel.tr",
       "kaynak_url": "https://golkoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "ordu:gulyali": {
       "belediye": "Gülyalı Belediyesi",
@@ -5510,7 +5554,7 @@
       "alan_adi": "gulyali.bel.tr",
       "eposta": "bilgi@gulyali.bel.tr",
       "kaynak_url": "https://gulyali.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:gurgentepe": {
       "belediye": "Gürgentepe Belediyesi",
@@ -5520,8 +5564,8 @@
       ],
       "alan_adi": "gurgentepe.bel.tr",
       "eposta": "bilgi@gurgentepe.bel.tr",
-      "kaynak_url": "https://www.gurgentepe.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://gurgentepe.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "ordu:ikizce": {
       "belediye": "İkizce Belediyesi",
@@ -5532,7 +5576,7 @@
       "alan_adi": "ikizce.bel.tr",
       "eposta": "info@ikizce.bel.tr",
       "kaynak_url": "https://www.ikizce.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:kabatas": {
       "belediye": "Kabataş Belediyesi",
@@ -5543,7 +5587,7 @@
       "alan_adi": "kabatas.bel.tr",
       "eposta": "info@kabatas.bel.tr",
       "kaynak_url": "https://kabatas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:korgan": {
       "belediye": "Korgan Belediyesi",
@@ -5554,7 +5598,7 @@
       "alan_adi": "korgan.bel.tr",
       "eposta": "info@korgan.bel.tr",
       "kaynak_url": "https://korgan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:kumru": {
       "belediye": "Kumru Belediyesi",
@@ -5565,7 +5609,7 @@
       "alan_adi": "kumru.bel.tr",
       "eposta": "info@kumru.bel.tr",
       "kaynak_url": "https://kumru.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:mesudiye": {
       "belediye": "Mesudiye Belediyesi",
@@ -5577,7 +5621,7 @@
       "alan_adi": "mesudiye.bel.tr",
       "eposta": "info@mesudiye.bel.tr",
       "kaynak_url": "https://mesudiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:ordubuyuksehir": {
       "belediye": "Ordu Büyükşehir Belediyesi",
@@ -5592,7 +5636,7 @@
       "alan_adi": "ordu.bel.tr",
       "eposta": "halkla.iliskiler@ordu.bel.tr",
       "kaynak_url": "https://ordu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:persembe": {
       "belediye": "Perşembe Belediyesi",
@@ -5603,7 +5647,7 @@
       "alan_adi": "persembe.bel.tr",
       "eposta": "bilgi@persembe.bel.tr",
       "kaynak_url": "https://persembe.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "ordu:ulubey": {
       "belediye": "Ulubey Belediyesi",
@@ -5613,7 +5657,7 @@
       ],
       "alan_adi": "ulubey.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "ordu:unye": {
       "belediye": "Ünye Belediyesi",
@@ -5624,7 +5668,7 @@
       ],
       "alan_adi": "unye.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "osmaniye:bahce": {
       "belediye": "Bahçe Belediyesi",
@@ -5635,7 +5679,7 @@
       "alan_adi": "bahce.bel.tr",
       "eposta": "iletisim@bahce.bel.tr",
       "kaynak_url": "https://bahce.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "osmaniye:duzici": {
       "belediye": "Düziçi Belediyesi",
@@ -5646,7 +5690,7 @@
       "alan_adi": "duzici.bel.tr",
       "eposta": "bilgi@duzici.bel.tr",
       "kaynak_url": "https://duzici.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "osmaniye:hasanbeyli": {
       "belediye": "Hasanbeyli Belediyesi",
@@ -5655,7 +5699,7 @@
         "Hasanbeyli Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "osmaniye:kadirli": {
       "belediye": "Kadirli Belediyesi",
@@ -5666,7 +5710,7 @@
       ],
       "alan_adi": "kadirli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "osmaniye:osmaniye": {
       "belediye": "Osmaniye Belediyesi",
@@ -5679,7 +5723,7 @@
         "Osmaniye Belediyesi Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "osmaniye:sumbas": {
       "belediye": "Sumbas Belediyesi",
@@ -5689,7 +5733,7 @@
       ],
       "alan_adi": "sumbas.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "osmaniye:toprakkale": {
       "belediye": "Toprakkale Belediyesi",
@@ -5698,8 +5742,10 @@
         "Kültür Merkezi ve Parkı"
       ],
       "alan_adi": "toprakkale.bel.tr",
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "bilgi@toprakkale.bel.tr",
+      "son_deneme": "2026-10-09",
+      "kaynak_url": "https://toprakkale.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "rize:ardesen": {
       "belediye": "Ardeşen Belediyesi",
@@ -5710,7 +5756,7 @@
       "alan_adi": "ardesen.bel.tr",
       "eposta": "bilgi@ardesen.bel.tr",
       "kaynak_url": "https://ardesen.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:camlihemsin": {
       "belediye": "Çamlıhemşin Belediyesi",
@@ -5722,7 +5768,7 @@
       "alan_adi": "camlihemsin.bel.tr",
       "eposta": "info@camlihemsin.bel.tr",
       "kaynak_url": "https://camlihemsin.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:cayeli": {
       "belediye": "Çayeli Belediyesi",
@@ -5733,7 +5779,8 @@
       "alan_adi": "cayeli.bel.tr",
       "eposta": "belediye@cayeli.bel.tr",
       "kaynak_url": "https://www.cayeli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "rize:derepazari": {
       "belediye": "Derepazarı Belediyesi",
@@ -5744,7 +5791,7 @@
       "alan_adi": "derepazari.bel.tr",
       "eposta": "bilgi@derepazari.bel.tr",
       "kaynak_url": "https://derepazari.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:findikli": {
       "belediye": "Fındıklı Belediyesi",
@@ -5756,7 +5803,7 @@
       "alan_adi": "findikli.bel.tr",
       "eposta": "bilgi@findikli.bel.tr",
       "kaynak_url": "https://findikli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:guneysu": {
       "belediye": "Güneysu Belediyesi",
@@ -5768,7 +5815,7 @@
       "alan_adi": "guneysu.bel.tr",
       "eposta": "info@guneysu.bel.tr",
       "kaynak_url": "https://guneysu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:hemsin": {
       "belediye": "Hemşin Belediyesi",
@@ -5779,7 +5826,7 @@
       "alan_adi": "hemsin.bel.tr",
       "eposta": "bilgi@hemsin.bel.tr",
       "kaynak_url": "https://hemsin.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:iyidere": {
       "belediye": "İyidere Belediyesi",
@@ -5790,7 +5837,7 @@
       "alan_adi": "iyidere.bel.tr",
       "eposta": "iletisim@iyidere.bel.tr",
       "kaynak_url": "https://iyidere.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:kalkandere": {
       "belediye": "Kalkandere Belediyesi",
@@ -5801,7 +5848,7 @@
       "alan_adi": "kalkandere.bel.tr",
       "eposta": "info@kalkandere.bel.tr",
       "kaynak_url": "https://kalkandere.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "rize:pazar": {
       "belediye": "Pazar Belediyesi",
@@ -5811,7 +5858,7 @@
       ],
       "alan_adi": "pazar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "rize:rize": {
       "belediye": "Rize Belediyesi",
@@ -5829,7 +5876,7 @@
       "alan_adi": "rize.bel.tr",
       "eposta": "belediye@rize.bel.tr",
       "kaynak_url": "https://www.rize.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:akyazi": {
       "belediye": "Akyazı Belediyesi",
@@ -5840,7 +5887,7 @@
       "alan_adi": "akyazi.bel.tr",
       "eposta": "info@akyazi.bel.tr",
       "kaynak_url": "https://www.akyazi.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:arifiye": {
       "belediye": "Arifiye Belediyesi",
@@ -5851,7 +5898,7 @@
       "alan_adi": "arifiye.bel.tr",
       "eposta": "bilgi@arifiye.bel.tr",
       "kaynak_url": "https://arifiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:erenler": {
       "belediye": "Erenler Belediyesi",
@@ -5862,7 +5909,7 @@
       "alan_adi": "erenler.bel.tr",
       "eposta": "info@erenler.bel.tr",
       "kaynak_url": "https://www.erenler.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:ferizli": {
       "belediye": "Ferizli Belediyesi",
@@ -5874,7 +5921,8 @@
       "alan_adi": "ferizli.bel.tr",
       "eposta": "info@ferizli.bel.tr",
       "kaynak_url": "https://ferizli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "sakarya:geyve": {
       "belediye": "Geyve Belediyesi",
@@ -5886,7 +5934,7 @@
       "alan_adi": "geyve.bel.tr",
       "eposta": "iletisim@geyve.bel.tr",
       "kaynak_url": "https://geyve.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:hendek": {
       "belediye": "Hendek Belediyesi",
@@ -5897,7 +5945,8 @@
       "alan_adi": "hendek.bel.tr",
       "eposta": "bilgi@hendek.bel.tr",
       "kaynak_url": "https://www.hendek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "sakarya:karapurcek": {
       "belediye": "Karapürçek Belediyesi",
@@ -5908,7 +5957,7 @@
       "alan_adi": "karapurcek.bel.tr",
       "eposta": "info@karapurcek.bel.tr",
       "kaynak_url": "https://karapurcek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:karasu": {
       "belediye": "Karasu Belediyesi",
@@ -5919,7 +5968,7 @@
       "alan_adi": "karasu.bel.tr",
       "eposta": "info@karasu.bel.tr",
       "kaynak_url": "https://karasu.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:kaynarca": {
       "belediye": "Kaynarca Belediyesi",
@@ -5929,7 +5978,7 @@
       ],
       "alan_adi": "kaynarca.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sakarya:pamukova": {
       "belediye": "Pamukova Belediyesi",
@@ -5940,7 +5989,7 @@
       "alan_adi": "pamukova.bel.tr",
       "eposta": "bilgi@pamukova.bel.tr",
       "kaynak_url": "https://pamukova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:sakaryabuyuksehir": {
       "belediye": "Sakarya Büyükşehir Belediyesi",
@@ -5956,7 +6005,7 @@
       ],
       "alan_adi": "sakarya.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sakarya:sapanca": {
       "belediye": "Sapanca Belediyesi",
@@ -5967,7 +6016,7 @@
       "alan_adi": "sapanca.bel.tr",
       "eposta": "belediye@sapanca.bel.tr",
       "kaynak_url": "https://sapanca.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:serdivan": {
       "belediye": "Serdivan Belediyesi",
@@ -5979,7 +6028,7 @@
       "alan_adi": "serdivan.bel.tr",
       "eposta": "info@serdivan.bel.tr",
       "kaynak_url": "https://serdivan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sakarya:sogutlu": {
       "belediye": "Söğütlü Belediyesi",
@@ -5989,7 +6038,7 @@
       ],
       "alan_adi": "sogutlu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sakarya:tarakli": {
       "belediye": "Taraklı Belediyesi",
@@ -6000,7 +6049,7 @@
       "alan_adi": "tarakli.bel.tr",
       "eposta": "info@tarakli.bel.tr",
       "kaynak_url": "https://www.tarakli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:alacam": {
       "belediye": "Alacam Belediyesi",
@@ -6011,7 +6060,7 @@
       "alan_adi": "alacam.bel.tr",
       "eposta": "alacam@alacam.bel.tr",
       "kaynak_url": "https://alacam.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:asarcik": {
       "belediye": "Asarcık Belediyesi",
@@ -6021,7 +6070,7 @@
       ],
       "alan_adi": "asarcik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "samsun:ayvacik": {
       "belediye": "Ayvacık Belediyesi",
@@ -6032,7 +6081,7 @@
       "alan_adi": "ayvacik.bel.tr",
       "eposta": "info@ayvacik.bel.tr",
       "kaynak_url": "https://ayvacik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:bafra": {
       "belediye": "Bafra Belediyesi",
@@ -6044,7 +6093,7 @@
       "alan_adi": "bafra.bel.tr",
       "eposta": "bilgi@bafra.bel.tr",
       "kaynak_url": "https://bafra.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:canik": {
       "belediye": "Canik Belediyesi",
@@ -6055,7 +6104,7 @@
       "alan_adi": "canik.bel.tr",
       "eposta": "bilgi@canik.bel.tr",
       "kaynak_url": "https://canik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:carsamba": {
       "belediye": "Çarşamba Belediyesi",
@@ -6066,7 +6115,7 @@
       "alan_adi": "carsamba.bel.tr",
       "eposta": "belediye@carsamba.bel.tr",
       "kaynak_url": "https://carsamba.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:havza": {
       "belediye": "Havza Belediyesi",
@@ -6077,7 +6126,7 @@
       "alan_adi": "havza.bel.tr",
       "eposta": "bilgi@havza.bel.tr",
       "kaynak_url": "https://www.havza.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:ilkadim": {
       "belediye": "İlkadım Belediyesi",
@@ -6086,7 +6135,7 @@
         "İlkadım Belediyesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "samsun:kavak": {
       "belediye": "Kavak Belediyesi",
@@ -6095,7 +6144,7 @@
         "Kavak Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "samsun:ladik": {
       "belediye": "Ladik Belediyesi",
@@ -6106,7 +6155,7 @@
       "alan_adi": "ladik.bel.tr",
       "eposta": "info@ladik.bel.tr",
       "kaynak_url": "https://www.ladik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:ondokuzmayis": {
       "belediye": "Ondokuzmayıs Belediyesi",
@@ -6115,7 +6164,7 @@
         "Ondokuzmayıs Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "samsun:salipazari": {
       "belediye": "Salıpazarı Belediyesi",
@@ -6126,7 +6175,7 @@
       "alan_adi": "salipazari.bel.tr",
       "eposta": "info@salipazari.bel.tr",
       "kaynak_url": "https://salipazari.bel.tr/sayfa/iletisim-formu-aydinlatma-metni",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:samsunbuyuksehir": {
       "belediye": "Samsun Büyükşehir Belediyesi",
@@ -6139,7 +6188,7 @@
       ],
       "alan_adi": "samsun.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "samsun:tekkekoy": {
       "belediye": "Tekkeköy Belediyesi",
@@ -6149,8 +6198,8 @@
       ],
       "alan_adi": "tekkekoy.bel.tr",
       "eposta": "info@tekkekoy.bel.tr",
-      "kaynak_url": "http://tekkekoy.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://tekkekoy.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "samsun:terme": {
       "belediye": "Terme Belediyesi",
@@ -6161,7 +6210,7 @@
       "alan_adi": "terme.bel.tr",
       "eposta": "info@terme.bel.tr",
       "kaynak_url": "https://terme.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:vezirkopru": {
       "belediye": "Vezirköprü Belediyesi",
@@ -6172,7 +6221,7 @@
       "alan_adi": "vezirkopru.bel.tr",
       "eposta": "bilgi@vezirkopru.bel.tr",
       "kaynak_url": "https://vezirkopru.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "samsun:yakakent": {
       "belediye": "Yakakent Belediyesi",
@@ -6183,7 +6232,7 @@
       "alan_adi": "yakakent.bel.tr",
       "eposta": "info@yakakent.bel.tr",
       "kaynak_url": "https://yakakent.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:akcakale": {
       "belediye": "Akçakale Belediyesi",
@@ -6194,7 +6243,7 @@
       "alan_adi": "akcakale.bel.tr",
       "eposta": "ozelkalem@akcakale.bel.tr",
       "kaynak_url": "https://akcakale.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:birecik": {
       "belediye": "Birecik Belediyesi",
@@ -6204,7 +6253,7 @@
       ],
       "alan_adi": "birecik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sanliurfa:bozova": {
       "belediye": "Bozova Belediyesi",
@@ -6215,7 +6264,7 @@
       "alan_adi": "bozova.bel.tr",
       "eposta": "bozova@bozova.bel.tr",
       "kaynak_url": "https://bozova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:ceylanpinar": {
       "belediye": "Ceylanpınar Belediyesi",
@@ -6223,8 +6272,11 @@
       "tesisler": [
         "Ceylanpınar Belediyesi Aile Çay Bahçesi"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "info@ceylanpinar.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "ceylanpinar.bel.tr",
+      "kaynak_url": "https://ceylanpinar.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:eyyubiye": {
       "belediye": "Eyyübiye Belediyesi",
@@ -6235,7 +6287,7 @@
       "alan_adi": "eyyubiye.bel.tr",
       "eposta": "info@eyyubiye.bel.tr",
       "kaynak_url": "https://eyyubiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:halfeti": {
       "belediye": "Halfeti Belediyesi",
@@ -6246,7 +6298,7 @@
       "alan_adi": "halfeti.bel.tr",
       "eposta": "bilgi@halfeti.bel.tr",
       "kaynak_url": "https://halfeti.bel.tr/tr",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:haliliye": {
       "belediye": "Haliliye Belediyesi",
@@ -6257,7 +6309,7 @@
       "alan_adi": "haliliye.bel.tr",
       "eposta": "haliliye@haliliye.bel.tr",
       "kaynak_url": "https://haliliye.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:hilvan": {
       "belediye": "Hilvan Belediyesi",
@@ -6267,7 +6319,7 @@
       ],
       "alan_adi": "hilvan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sanliurfa:karakopru": {
       "belediye": "Karaköprü Belediyesi",
@@ -6279,7 +6331,7 @@
       "alan_adi": "karakopru.bel.tr",
       "eposta": "info@karakopru.bel.tr",
       "kaynak_url": "https://www.karakopru.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:sanliurfabuyuksehir": {
       "belediye": "Şanlıurfa Büyükşehir Belediyesi",
@@ -6293,7 +6345,7 @@
       "alan_adi": "sanliurfa.bel.tr",
       "eposta": "bilgi@sanliurfa.bel.tr",
       "kaynak_url": "https://sanliurfa.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:siverek": {
       "belediye": "Siverek Belediyesi",
@@ -6304,7 +6356,7 @@
       "alan_adi": "siverek.bel.tr",
       "eposta": "bilgi@siverek.bel.tr",
       "kaynak_url": "https://siverek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sanliurfa:suruc": {
       "belediye": "Suruç Belediyesi",
@@ -6314,7 +6366,7 @@
       ],
       "alan_adi": "suruc.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sanliurfa:viransehir": {
       "belediye": "Viranşehir Belediyesi",
@@ -6325,7 +6377,7 @@
       "alan_adi": "viransehir.bel.tr",
       "eposta": "info@viransehir.bel.tr",
       "kaynak_url": "https://viransehir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "siirt:baykan": {
       "belediye": "Baykan Belediyesi",
@@ -6335,7 +6387,7 @@
       ],
       "alan_adi": "baykan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "siirt:eruh": {
       "belediye": "Eruh Belediyesi",
@@ -6346,7 +6398,7 @@
       "alan_adi": "eruh.bel.tr",
       "eposta": "belediye@eruh.bel.tr",
       "kaynak_url": "https://eruh.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "siirt:kurtalan": {
       "belediye": "Kurtalan Belediyesi",
@@ -6356,7 +6408,7 @@
       ],
       "alan_adi": "kurtalan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "siirt:pervari": {
       "belediye": "Pervari Belediyesi",
@@ -6365,7 +6417,7 @@
         "Pervari Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "siirt:siirt": {
       "belediye": "Siirt Belediyesi",
@@ -6379,7 +6431,7 @@
       "alan_adi": "siirt.bel.tr",
       "eposta": "info@siirt.bel.tr",
       "kaynak_url": "https://siirt.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "siirt:sirvan": {
       "belediye": "Şirvan Belediyesi",
@@ -6388,7 +6440,7 @@
         "Şirvan Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "siirt:tillo": {
       "belediye": "Tillo Belediyesi",
@@ -6400,7 +6452,7 @@
       "alan_adi": "tillo.bel.tr",
       "eposta": "bilgi@tillo.bel.tr",
       "kaynak_url": "https://tillo.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sinop:ayancik": {
       "belediye": "Ayancık Belediyesi",
@@ -6410,8 +6462,8 @@
       ],
       "alan_adi": "ayancik.bel.tr",
       "eposta": "ayancikbelediyesi@ayancik.bel.tr",
-      "kaynak_url": "https://www.ayancik.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.ayancik.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "sinop:boyabat": {
       "belediye": "Boyabat Belediyesi",
@@ -6422,7 +6474,7 @@
       ],
       "alan_adi": "boyabat.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sinop:dikmen": {
       "belediye": "Dikmen Belediyesi",
@@ -6432,7 +6484,7 @@
       ],
       "alan_adi": "dikmen.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sinop:duragan": {
       "belediye": "Durağan Belediyesi",
@@ -6442,7 +6494,7 @@
       ],
       "alan_adi": "duragan.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sinop:erfelek": {
       "belediye": "Erfelek Belediyesi",
@@ -6453,7 +6505,7 @@
       "alan_adi": "erfelek.bel.tr",
       "eposta": "info@erfelek.bel.tr",
       "kaynak_url": "https://erfelek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sinop:gerze": {
       "belediye": "Gerze Belediyesi",
@@ -6463,7 +6515,7 @@
       ],
       "alan_adi": "gerze.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sinop:sarayduzu": {
       "belediye": "Saraydüzü Belediyesi",
@@ -6474,7 +6526,7 @@
       "alan_adi": "sarayduzu.bel.tr",
       "eposta": "info@sarayduzu.bel.tr",
       "kaynak_url": "https://sarayduzu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sinop:sinop": {
       "belediye": "Sinop Belediyesi",
@@ -6487,8 +6539,8 @@
       ],
       "alan_adi": "sinop.bel.tr",
       "eposta": "halklailiskiler@sinop.bel.tr",
-      "kaynak_url": "https://sinop.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.sinop.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "sinop:turkeli": {
       "belediye": "Türkeli Belediyesi",
@@ -6498,7 +6550,7 @@
       ],
       "alan_adi": "turkeli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sirnak:beytussebap": {
       "belediye": "Beytüşşebap Belediyesi",
@@ -6509,7 +6561,7 @@
       "alan_adi": "beytussebap.bel.tr",
       "eposta": "bilgi@beytussebap.bel.tr",
       "kaynak_url": "https://beytussebap.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sirnak:cizre": {
       "belediye": "Cizre Belediyesi",
@@ -6522,7 +6574,7 @@
       "alan_adi": "cizre.bel.tr",
       "eposta": "bilgi@cizre.bel.tr",
       "kaynak_url": "https://www.cizre.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sirnak:guclukonak": {
       "belediye": "Güçlükonak Belediyesi",
@@ -6532,7 +6584,7 @@
       ],
       "alan_adi": "guclukonak.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sirnak:idil": {
       "belediye": "İdil Belediyesi",
@@ -6543,7 +6595,7 @@
       "alan_adi": "idil.bel.tr",
       "eposta": "info@idil.bel.tr",
       "kaynak_url": "https://idil.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sirnak:silopi": {
       "belediye": "Silopi Belediyesi",
@@ -6555,7 +6607,7 @@
       "alan_adi": "silopi.bel.tr",
       "eposta": "info@silopi.bel.tr",
       "kaynak_url": "https://silopi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sirnak:sirnak": {
       "belediye": "Şırnak Belediyesi",
@@ -6567,7 +6619,7 @@
       "alan_adi": "sirnak.bel.tr",
       "eposta": "sirnakbelediyesi@sirnak.bel.tr",
       "kaynak_url": "https://www.sirnak.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sirnak:uludere": {
       "belediye": "Uludere Belediyesi",
@@ -6576,7 +6628,7 @@
         "Konuk Evi ve Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sivas:altinyayla": {
       "belediye": "Altınyayla Belediyesi",
@@ -6585,7 +6637,7 @@
         "Altınyayla Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sivas:divrigi": {
       "belediye": "Divriği Belediyesi",
@@ -6596,7 +6648,7 @@
       "alan_adi": "divrigi.bel.tr",
       "eposta": "bilgi@divrigi.bel.tr",
       "kaynak_url": "https://www.divrigi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:dogansar": {
       "belediye": "Doğanşar Belediyesi",
@@ -6607,7 +6659,7 @@
       "alan_adi": "dogansar.bel.tr",
       "eposta": "bilgi@dogansar.bel.tr",
       "kaynak_url": "https://dogansar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:gemerek": {
       "belediye": "Gemerek Belediyesi",
@@ -6618,7 +6670,7 @@
       "alan_adi": "gemerek.bel.tr",
       "eposta": "info@gemerek.bel.tr",
       "kaynak_url": "https://gemerek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:golova": {
       "belediye": "Gölova Belediyesi",
@@ -6628,7 +6680,7 @@
       ],
       "alan_adi": "golova.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sivas:gurun": {
       "belediye": "Gürün Belediyesi",
@@ -6639,7 +6691,7 @@
       "alan_adi": "gurun.bel.tr",
       "eposta": "info@gurun.bel.tr",
       "kaynak_url": "https://gurun.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:hafik": {
       "belediye": "Hafik Belediyesi",
@@ -6650,7 +6702,7 @@
       "alan_adi": "hafik.bel.tr",
       "eposta": "hafik@hafik.bel.tr",
       "kaynak_url": "https://www.hafik.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:imranli": {
       "belediye": "İmranlı Belediyesi",
@@ -6661,7 +6713,8 @@
       "alan_adi": "imranli.bel.tr",
       "eposta": "imranli@imranli.bel.tr",
       "kaynak_url": "https://imranli.bel.tr/iletisim.html",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "sivas:kangal": {
       "belediye": "Kangal Belediyesi",
@@ -6672,7 +6725,7 @@
       "alan_adi": "kangal.bel.tr",
       "eposta": "bilgi@kangal.bel.tr",
       "kaynak_url": "https://kangal.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:koyulhisar": {
       "belediye": "Koyulhisar Belediyesi",
@@ -6683,7 +6736,7 @@
       "alan_adi": "koyulhisar.bel.tr",
       "eposta": "info@koyulhisar.bel.tr",
       "kaynak_url": "https://koyulhisar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:sarkisla": {
       "belediye": "Şarkışla Belediyesi",
@@ -6694,7 +6747,7 @@
       "alan_adi": "sarkisla.bel.tr",
       "eposta": "info@sarkisla.bel.tr",
       "kaynak_url": "https://sarkisla.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:sivas": {
       "belediye": "Sivas Belediyesi",
@@ -6709,7 +6762,8 @@
       "alan_adi": "sivas.bel.tr",
       "eposta": "bilgi@sivas.bel.tr",
       "kaynak_url": "https://sivas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "sivas:susehri": {
       "belediye": "Suşehri Belediyesi",
@@ -6719,7 +6773,7 @@
       ],
       "alan_adi": "susehri.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "sivas:ulas": {
       "belediye": "Ulaş Belediyesi",
@@ -6730,7 +6784,7 @@
       "alan_adi": "ulas.bel.tr",
       "eposta": "bilgi@ulas.bel.tr",
       "kaynak_url": "https://www.ulas.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:yildizeli": {
       "belediye": "Yıldızeli Belediyesi",
@@ -6741,7 +6795,7 @@
       "alan_adi": "yildizeli.bel.tr",
       "eposta": "info@yildizeli.bel.tr",
       "kaynak_url": "https://yildizeli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "sivas:zara": {
       "belediye": "Zara Belediyesi",
@@ -6752,7 +6806,7 @@
       "alan_adi": "zara.bel.tr",
       "eposta": "zara@zara.bel.tr",
       "kaynak_url": "https://www.zara.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:corlu": {
       "belediye": "Çorlu Belediyesi",
@@ -6764,7 +6818,7 @@
       "alan_adi": "corlu.bel.tr",
       "eposta": "info@corlu.bel.tr",
       "kaynak_url": "https://corlu.bel.tr/Default",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:ergene": {
       "belediye": "Ergene Belediyesi",
@@ -6775,7 +6829,7 @@
       "alan_adi": "ergene.bel.tr",
       "eposta": "info@ergene.bel.tr",
       "kaynak_url": "https://www.ergene.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:hayrabolu": {
       "belediye": "Hayrabolu Belediyesi",
@@ -6785,8 +6839,8 @@
       ],
       "alan_adi": "hayrabolu.bel.tr",
       "eposta": "hayrabolu@hayrabolu.bel.tr",
-      "kaynak_url": "https://www.hayrabolu.bel.tr/index.html",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.hayrabolu.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:kapakli": {
       "belediye": "Kapaklı Belediyesi",
@@ -6797,7 +6851,7 @@
       ],
       "alan_adi": "kapakli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "tekirdag:malkara": {
       "belediye": "Malkara Belediyesi",
@@ -6808,7 +6862,7 @@
       "alan_adi": "malkara.bel.tr",
       "eposta": "info@malkara.bel.tr",
       "kaynak_url": "https://www.malkara.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:marmaraereglisi": {
       "belediye": "Marmaraereğlisi Belediyesi",
@@ -6819,7 +6873,7 @@
       "alan_adi": "marmaraereglisi.bel.tr",
       "eposta": "info@marmaraereglisi.bel.tr",
       "kaynak_url": "https://marmaraereglisi.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:muratli": {
       "belediye": "Muratlı Belediyesi",
@@ -6830,7 +6884,7 @@
       "alan_adi": "muratli.bel.tr",
       "eposta": "info@muratli.bel.tr",
       "kaynak_url": "https://muratli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:saray": {
       "belediye": "Saray Belediyesi",
@@ -6841,7 +6895,7 @@
       "alan_adi": "saray.bel.tr",
       "eposta": "iletisim@saray.bel.tr",
       "kaynak_url": "https://saray.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:sarkoy": {
       "belediye": "Şarköy Belediyesi",
@@ -6851,8 +6905,8 @@
       ],
       "alan_adi": "sarkoy.bel.tr",
       "eposta": "bilgi@sarkoy.bel.tr",
-      "kaynak_url": "https://www.sarkoy.bel.tr/index.html",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://sarkoy.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:suleymanpasa": {
       "belediye": "Süleymanpaşa Belediyesi",
@@ -6864,7 +6918,7 @@
       "alan_adi": "suleymanpasa.bel.tr",
       "eposta": "ozelkalem@suleymanpasa.bel.tr",
       "kaynak_url": "https://suleymanpasa.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tekirdag:tekirdag": {
       "belediye": "Tekirdağ Belediyesi",
@@ -6873,7 +6927,8 @@
         "Tekirdağ Belediyesi Sosyal Tesisleri Cafe"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01",
+      "alan_adi": "tekirdag.bel.tr"
     },
     "tekirdag:tekirdagbuyuksehir": {
       "belediye": "Tekirdağ Büyükşehir Belediyesi",
@@ -6884,7 +6939,8 @@
         "Tek Kafe Çerkezköy"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01",
+      "alan_adi": "tekirdag.bel.tr"
     },
     "tokat:almus": {
       "belediye": "Almus Belediyesi",
@@ -6892,8 +6948,11 @@
       "tesisler": [
         "Almus Baraj Gölü Sosyal Tesisleri"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "almus@almus.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "almus.bel.tr",
+      "kaynak_url": "https://almus.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "tokat:erbaa": {
       "belediye": "Erbaa Belediyesi",
@@ -6904,7 +6963,7 @@
       "alan_adi": "erbaa.bel.tr",
       "eposta": "erbaa@erbaa.bel.tr",
       "kaynak_url": "https://erbaa.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tokat:niksar": {
       "belediye": "Niksar Belediyesi",
@@ -6915,7 +6974,7 @@
       "alan_adi": "niksar.bel.tr",
       "eposta": "info@niksar.bel.tr",
       "kaynak_url": "https://niksar.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tokat:pazar": {
       "belediye": "Pazar Belediyesi",
@@ -6925,7 +6984,7 @@
       ],
       "alan_adi": "pazar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "tokat:resadiye": {
       "belediye": "Reşadiye Belediyesi",
@@ -6936,7 +6995,7 @@
       "alan_adi": "resadiye.bel.tr",
       "eposta": "iletisim@resadiye.bel.tr",
       "kaynak_url": "https://resadiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tokat:tokat": {
       "belediye": "Tokat Belediyesi",
@@ -6951,7 +7010,7 @@
       "alan_adi": "tokat.bel.tr",
       "eposta": "beyazmasa@tokat.bel.tr",
       "kaynak_url": "https://tokat.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tokat:zile": {
       "belediye": "Zile Belediyesi",
@@ -6960,7 +7019,7 @@
         "Zile Kalesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "trabzon:akcaabat": {
       "belediye": "Akçaabat Belediyesi",
@@ -6972,7 +7031,7 @@
       "alan_adi": "akcaabat.bel.tr",
       "eposta": "akcaabat@akcaabat.bel.tr",
       "kaynak_url": "https://akcaabat.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "trabzon:arakli": {
       "belediye": "Araklı Belediyesi",
@@ -6983,7 +7042,7 @@
       "alan_adi": "arakli.bel.tr",
       "eposta": "iletisim@arakli.bel.tr",
       "kaynak_url": "https://arakli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "trabzon:arsin": {
       "belediye": "Arsin Belediyesi",
@@ -6993,7 +7052,7 @@
       ],
       "alan_adi": "arsin.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "trabzon:macka": {
       "belediye": "Maçka Belediyesi",
@@ -7004,7 +7063,7 @@
       "alan_adi": "macka.bel.tr",
       "eposta": "info@macka.bel.tr",
       "kaynak_url": "https://macka.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "trabzon:ortahisar": {
       "belediye": "Ortahisar Belediyesi",
@@ -7016,7 +7075,7 @@
       ],
       "alan_adi": "ortahisar.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "trabzon:trabzonbuyuksehir": {
       "belediye": "Trabzon Büyükşehir Belediyesi",
@@ -7035,7 +7094,7 @@
       "alan_adi": "trabzon.bel.tr",
       "eposta": "info@trabzon.bel.tr",
       "kaynak_url": "https://trabzon.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "trabzon:yomra": {
       "belediye": "Yomra Belediyesi",
@@ -7046,7 +7105,7 @@
       "alan_adi": "yomra.bel.tr",
       "eposta": "bilgi@yomra.bel.tr",
       "kaynak_url": "https://yomra.bel.tr/Anasayfa",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tunceli:cemisgezek": {
       "belediye": "Çemişgezek Belediyesi",
@@ -7057,7 +7116,7 @@
       "alan_adi": "cemisgezek.bel.tr",
       "eposta": "info@cemisgezek.bel.tr",
       "kaynak_url": "https://www.cemisgezek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tunceli:ovacik": {
       "belediye": "Ovacık Belediyesi",
@@ -7067,7 +7126,7 @@
       ],
       "alan_adi": "ovacik.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "tunceli:pertek": {
       "belediye": "Pertek Belediyesi",
@@ -7077,7 +7136,7 @@
       ],
       "alan_adi": "pertek.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "tunceli:pulumur": {
       "belediye": "Pülümür Belediyesi",
@@ -7088,7 +7147,7 @@
       "alan_adi": "pulumur.bel.tr",
       "eposta": "bilgi@pulumur.bel.tr",
       "kaynak_url": "https://pulumur.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "tunceli:tunceli": {
       "belediye": "Tunceli Belediyesi",
@@ -7100,7 +7159,7 @@
       ],
       "alan_adi": "tunceli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "usak:banaz": {
       "belediye": "Banaz Belediyesi",
@@ -7110,7 +7169,7 @@
         "Banaz Belediyesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "usak:esme": {
       "belediye": "Eşme Belediyesi",
@@ -7121,7 +7180,7 @@
       "alan_adi": "esme.bel.tr",
       "eposta": "bilgi@esme.bel.tr",
       "kaynak_url": "https://esme.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "usak:karahalli": {
       "belediye": "Karahallı Belediyesi",
@@ -7131,7 +7190,7 @@
       ],
       "alan_adi": "karahalli.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "usak:sivasli": {
       "belediye": "Sivaslı Belediyesi",
@@ -7142,7 +7201,7 @@
       "alan_adi": "sivasli.bel.tr",
       "eposta": "bilgi@sivasli.bel.tr",
       "kaynak_url": "https://sivasli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "usak:ulubey": {
       "belediye": "Ulubey Belediyesi",
@@ -7153,7 +7212,7 @@
       ],
       "alan_adi": "ulubey.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "usak:usak": {
       "belediye": "Uşak Belediyesi",
@@ -7169,8 +7228,8 @@
       ],
       "alan_adi": "usak.bel.tr",
       "eposta": "bilgi@usak.bel.tr",
-      "kaynak_url": "https://usak.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.usak.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "van:bahcesaray": {
       "belediye": "Bahçesaray Belediyesi",
@@ -7181,7 +7240,7 @@
       "alan_adi": "bahcesaray.bel.tr",
       "eposta": "bilgi@bahcesaray.bel.tr",
       "kaynak_url": "https://bahcesaray.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:baskale": {
       "belediye": "Başkale Belediyesi",
@@ -7190,7 +7249,7 @@
         "Başkale Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "van:caldiran": {
       "belediye": "Çaldıran Belediyesi",
@@ -7198,8 +7257,11 @@
       "tesisler": [
         "Çaldıran Belediyesi Termal Tesisleri"
       ],
-      "eposta": null,
-      "son_deneme": "2026-10-09"
+      "eposta": "iletisim@caldiran.bel.tr",
+      "son_deneme": "2026-10-09",
+      "alan_adi": "caldiran.bel.tr",
+      "kaynak_url": "https://caldiran.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "van:catak": {
       "belediye": "Çatak Belediyesi",
@@ -7210,7 +7272,7 @@
       "alan_adi": "catak.bel.tr",
       "eposta": "catakbelediyesi@catak.bel.tr",
       "kaynak_url": "https://catak.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:edremit": {
       "belediye": "Edremit Belediyesi",
@@ -7221,7 +7283,7 @@
       ],
       "alan_adi": "edremit.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "van:ercis": {
       "belediye": "Erciş Belediyesi",
@@ -7232,7 +7294,7 @@
       "alan_adi": "ercis.bel.tr",
       "eposta": "basin@ercis.bel.tr",
       "kaynak_url": "https://www.ercis.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:gevas": {
       "belediye": "Gevaş Belediyesi",
@@ -7241,7 +7303,7 @@
         "Akdamar Adası İskelesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "van:gurpinar": {
       "belediye": "Gürpınar Belediyesi",
@@ -7250,7 +7312,8 @@
         "Gürpınar Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01",
+      "alan_adi": "gurpinar.bel.tr"
     },
     "van:ipekyolu": {
       "belediye": "İpekyolu Belediyesi",
@@ -7261,7 +7324,7 @@
       "alan_adi": "ipekyolu.bel.tr",
       "eposta": "beyazmasa@ipekyolu.bel.tr",
       "kaynak_url": "https://www.ipekyolu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:muradiye": {
       "belediye": "Muradiye Belediyesi",
@@ -7272,7 +7335,7 @@
       "alan_adi": "muradiye.bel.tr",
       "eposta": "info@muradiye.bel.tr",
       "kaynak_url": "https://www.muradiye.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:ozalp": {
       "belediye": "Özalp Belediyesi",
@@ -7282,7 +7345,7 @@
       ],
       "alan_adi": "ozalp.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "van:saray": {
       "belediye": "Saray Belediyesi",
@@ -7293,7 +7356,7 @@
       "alan_adi": "saray.bel.tr",
       "eposta": "iletisim@saray.bel.tr",
       "kaynak_url": "https://saray.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "van:vanbuyuksehir": {
       "belediye": "Van Büyükşehir Belediyesi",
@@ -7305,7 +7368,7 @@
       ],
       "alan_adi": "van.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yalova:altinova": {
       "belediye": "Altınova Belediyesi",
@@ -7316,7 +7379,8 @@
       "alan_adi": "altinova.bel.tr",
       "eposta": "altinova@altinova.bel.tr",
       "kaynak_url": "https://altinova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-10-09",
+      "son_deneme": "2026-12-01"
     },
     "yalova:armutlu": {
       "belediye": "Armutlu Belediyesi",
@@ -7327,7 +7391,7 @@
       "alan_adi": "armutlu.bel.tr",
       "eposta": "bilgi@armutlu.bel.tr",
       "kaynak_url": "https://armutlu.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yalova:ciftlikkoy": {
       "belediye": "Çiftlikköy Belediyesi",
@@ -7338,7 +7402,7 @@
         "Çiftlikköy Belediyesi Saklı Bahçe Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yalova:cinarcik": {
       "belediye": "Çınarcık Belediyesi",
@@ -7348,8 +7412,8 @@
       ],
       "alan_adi": "cinarcik.bel.tr",
       "eposta": "info@cinarcik.bel.tr",
-      "kaynak_url": "https://cinarcik.bel.tr/iletisim",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://cinarcik.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "yalova:kadikoy": {
       "belediye": "Kadıköy Belediyesi",
@@ -7359,7 +7423,7 @@
       ],
       "alan_adi": "kadikoy.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yalova:taskopru": {
       "belediye": "Taşköprü Belediyesi",
@@ -7368,7 +7432,7 @@
         "Taşköprü Belediyesi Sosyal Tesisi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yalova:termal": {
       "belediye": "Termal Belediyesi",
@@ -7379,7 +7443,7 @@
       ],
       "alan_adi": "termal.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yalova:yalova": {
       "belediye": "Yalova Belediyesi",
@@ -7392,7 +7456,7 @@
       "alan_adi": "yalova.bel.tr",
       "eposta": "info@yalova.bel.tr",
       "kaynak_url": "https://yalova.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:akdagmadeni": {
       "belediye": "Akdağmadeni Belediyesi",
@@ -7404,7 +7468,7 @@
       "alan_adi": "akdagmadeni.bel.tr",
       "eposta": "akdagmadeni@akdagmadeni.bel.tr",
       "kaynak_url": "https://akdagmadeni.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:aydincik": {
       "belediye": "Aydıncık Belediyesi",
@@ -7413,7 +7477,7 @@
         "Kazankaya Kanyonu Sosyal Tesisleri"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yozgat:bogazliyan": {
       "belediye": "Boğazlıyan Belediyesi",
@@ -7424,7 +7488,7 @@
       "alan_adi": "bogazliyan.bel.tr",
       "eposta": "bilgi@bogazliyan.bel.tr",
       "kaynak_url": "https://bogazliyan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:candir": {
       "belediye": "Çandır Belediyesi",
@@ -7433,9 +7497,9 @@
         "Çandır Belediyesi Aile Çay Bahçesi"
       ],
       "alan_adi": "candir.bel.tr",
-      "eposta": "info@candir.bel.tr",
+      "eposta": "bilgi@candir.bel.tr",
       "kaynak_url": "https://candir.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:cayiralan": {
       "belediye": "Çayıralan Belediyesi",
@@ -7446,7 +7510,7 @@
       "alan_adi": "cayiralan.bel.tr",
       "eposta": "info@cayiralan.bel.tr",
       "kaynak_url": "https://cayiralan.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:cekerek": {
       "belediye": "Çekerek Belediyesi",
@@ -7457,7 +7521,7 @@
       "alan_adi": "cekerek.bel.tr",
       "eposta": "cekerek@cekerek.bel.tr",
       "kaynak_url": "https://cekerek.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:kadisehri": {
       "belediye": "Kadışehri Belediyesi",
@@ -7468,7 +7532,7 @@
       "alan_adi": "kadisehri.bel.tr",
       "eposta": "info@kadisehri.bel.tr",
       "kaynak_url": "https://kadisehri.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:saraykent": {
       "belediye": "Saraykent Belediyesi",
@@ -7479,7 +7543,7 @@
       "alan_adi": "saraykent.bel.tr",
       "eposta": "info@saraykent.bel.tr",
       "kaynak_url": "https://saraykent.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:sarikaya": {
       "belediye": "Sarıkaya Belediyesi",
@@ -7490,7 +7554,7 @@
       "alan_adi": "sarikaya.bel.tr",
       "eposta": "sarikaya@sarikaya.bel.tr",
       "kaynak_url": "https://sarikaya.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:sefaatli": {
       "belediye": "Şefaatli Belediyesi",
@@ -7501,7 +7565,7 @@
       "alan_adi": "sefaatli.bel.tr",
       "eposta": "info@sefaatli.bel.tr",
       "kaynak_url": "https://sefaatli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:yenifakili": {
       "belediye": "Yenifakılı Belediyesi",
@@ -7512,7 +7576,7 @@
       "alan_adi": "yenifakili.bel.tr",
       "eposta": "info@yenifakili.bel.tr",
       "kaynak_url": "https://www.yenifakili.bel.tr:443/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "yozgat:yerkoy": {
       "belediye": "Yerköy Belediyesi",
@@ -7521,7 +7585,7 @@
         "Yerköy Belediyesi Aile Çay Bahçesi"
       ],
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "yozgat:yozgat": {
       "belediye": "Yozgat Belediyesi",
@@ -7533,7 +7597,7 @@
       ],
       "alan_adi": "yozgat.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "zonguldak:caycuma": {
       "belediye": "Çaycuma Belediyesi",
@@ -7545,7 +7609,7 @@
       "alan_adi": "caycuma.bel.tr",
       "eposta": "halkmasasi@caycuma.bel.tr",
       "kaynak_url": "https://caycuma.bel.tr/iletisim/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "zonguldak:devrek": {
       "belediye": "Devrek Belediyesi",
@@ -7555,7 +7619,7 @@
       ],
       "alan_adi": "devrek.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "zonguldak:eregli": {
       "belediye": "Ereğli Belediyesi",
@@ -7567,8 +7631,8 @@
       ],
       "alan_adi": "eregli.bel.tr",
       "eposta": "bilgi@eregli.bel.tr",
-      "kaynak_url": "https://eregli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "kaynak_url": "https://www.eregli.bel.tr/",
+      "son_kontrol": "2026-12-01"
     },
     "zonguldak:gokcebey": {
       "belediye": "Gökçebey Belediyesi",
@@ -7579,7 +7643,7 @@
       "alan_adi": "gokcebey.bel.tr",
       "eposta": "bilgi@gokcebey.bel.tr",
       "kaynak_url": "https://www.gokcebey.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "zonguldak:kilimli": {
       "belediye": "Kilimli Belediyesi",
@@ -7591,7 +7655,7 @@
       "alan_adi": "kilimli.bel.tr",
       "eposta": "yazi.isleri@kilimli.bel.tr",
       "kaynak_url": "https://kilimli.bel.tr/",
-      "son_kontrol": "2026-10-09"
+      "son_kontrol": "2026-12-01"
     },
     "zonguldak:kozlu": {
       "belediye": "Kozlu Belediyesi",
@@ -7601,7 +7665,7 @@
       ],
       "alan_adi": "kozlu.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     },
     "zonguldak:zonguldak": {
       "belediye": "Zonguldak Belediyesi",
@@ -7616,7 +7680,7 @@
       ],
       "alan_adi": "zonguldak.bel.tr",
       "eposta": null,
-      "son_deneme": "2026-10-09"
+      "son_deneme": "2026-12-01"
     }
   }
 }
