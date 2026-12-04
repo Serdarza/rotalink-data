@@ -1,6 +1,6 @@
 {
   "aciklama": "Kış Keşfet yayın dosyası. Kayak, termal ve kış rotası taramaları ayrı GitHub Actions ile aylık güncellenir. Ana misafirhane ve fiyat verisine dokunulmaz.",
-  "sonBirlestirme": "2026-12-02",
+  "sonBirlestirme": "2026-12-04",
   "kayitlar": [
     {
       "id": "kayak-bursa-uludag",
@@ -563,7 +563,7 @@
       "telefon": "",
       "kullanimTuru": "Günübirlik",
       "resmiKaynak": "https://erzurum.ktb.gov.tr/tr-56072/kis-turizmi.html",
-      "sonDogrulama": "2026-11-04"
+      "sonDogrulama": "2026-12-04"
     },
     {
       "id": "gezi-kars-allahuekber",
@@ -577,7 +577,7 @@
       "telefon": "",
       "kullanimTuru": "Günübirlik",
       "resmiKaynak": "https://kars.ktb.gov.tr/Eklenti/82532,rota-karspdf.pdf?0=",
-      "sonDogrulama": "2026-11-04"
+      "sonDogrulama": "2026-12-04"
     },
     {
       "id": "gezi-ardahan-cildir",
@@ -591,7 +591,7 @@
       "telefon": "",
       "kullanimTuru": "Günübirlik",
       "resmiKaynak": "https://kars.ktb.gov.tr/Eklenti/82532,rota-karspdf.pdf?0=",
-      "sonDogrulama": "2026-11-04"
+      "sonDogrulama": "2026-12-04"
     },
     {
       "id": "gezi-agri-agri-dagi-milli-parki",
