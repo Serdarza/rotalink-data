@@ -56119,6 +56119,16 @@
       "tarife": null,
       "il": "Trabzon",
       "isim": "TRT Trabzon Misafirhanesi"
+    },
+    {
+      "fiyat_sivil": "1500tl",
+      "fiyat_kamu_personeli": null,
+      "fiyat_kurum_personeli": null,
+      "kaynak": "Sivil Bildirim",
+      "gecerlilik": "",
+      "tarife": null,
+      "il": "Gaziantep",
+      "isim": "Gaziantep İl Tarım ve Orman Müdürlüğü Sosyal Tesisleri"
     }
   ]
 }
