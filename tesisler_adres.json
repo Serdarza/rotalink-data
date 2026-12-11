@@ -4708,7 +4708,7 @@
                   {
                       "il":  "Kastamonu",
                       "isim":  "İnebolu Belediye Osman Sungur Motel",
-                      "adres":  "Boyran, 37500 İnebolu/Kastamonu",
+                      "adres":  "Boyran Mah., İsmet Paşa Cad. No:1, 37500 İnebolu/Kastamonu",
                       "ilce":  "İnebolu"
                   },
                   {
@@ -14216,7 +14216,7 @@
                   {
                       "il":  "Muğla",
                       "isim":  "Muğla Fethiye Şehit Yüzbaşı Özgür Özekin Turizm Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
-                      "adres":  "",
+                      "adres":  "Kesikkapı Mah., Ali Gaffar Okkan Cad. No:5, 48300 Fethiye/Muğla",
                       "ilce":  "Fethiye"
                   },
                   {
@@ -16236,12 +16236,6 @@
                       "ilce":  "Altınordu"
                   },
                   {
-                      "il":  "Denizli",
-                      "isim":  "Osman Sungur Motel",
-                      "adres":  "Karahayıt, Pamukkale / Denizli",
-                      "ilce":  "Pamukkale"
-                  },
-                  {
                       "il":  "Gaziantep",
                       "isim":  "İslahiye Merinos Ali Erdemoğlu Öğretmenevi ve Akşam Sanat Okulu",
                       "adres":  "İslahiye / Gaziantep",
@@ -16252,12 +16246,6 @@
                       "isim":  "Tarsus Ashabi Kehf Turizm Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
                       "adres":  "Tarsus / Mersin",
                       "ilce":  "Tarsus"
-                  },
-                  {
-                      "il":  "Düzce",
-                      "isim":  "Şehit Yüzbaşı Özgür Özekin Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
-                      "adres":  "Merkez, Çıraklık Meslek Okulu yanı / Düzce",
-                      "ilce":  "Merkez"
                   },
                   {
                       "il":  "İstanbul",

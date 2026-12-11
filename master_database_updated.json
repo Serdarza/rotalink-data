@@ -32891,9 +32891,9 @@
         },
         {
             "isim": "İnebolu Belediye Osman Sungur Motel",
-            "tip": "Öğretmenevi",
+            "tip": "Belediye Misafirhanesi",
             "il": "Kastamonu",
-            "adres": "Kargı Mahallesi. Banka Sokak. No: 1/3. Tosya – KASTAMONU",
+            "adres": "Boyran Mah., İsmet Paşa Cad. No:1, 37500 İnebolu/Kastamonu",
             "telefon": "0366 811 50 60",
             "latitude": 41.97757957226708,
             "longitude": 33.753394042821874
@@ -42739,15 +42739,6 @@
             "telefon2": "0452 237 02 19"
         },
         {
-            "isim": "Osman Sungur Motel",
-            "tip": "Konukevi",
-            "il": "Denizli",
-            "adres": "Karahayıt, Pamukkale / Denizli",
-            "telefon": "",
-            "latitude": 37.785,
-            "longitude": 29.117
-        },
-        {
             "isim": "İslahiye Merinos Ali Erdemoğlu Öğretmenevi ve Akşam Sanat Okulu",
             "tip": "Öğretmenevi",
             "il": "Gaziantep",
@@ -42765,15 +42756,6 @@
             "telefon": "0324 614 23 32",
             "latitude": 36.9176,
             "longitude": 34.8956
-        },
-        {
-            "isim": "Şehit Yüzbaşı Özgür Özekin Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
-            "tip": "Uygulama Oteli",
-            "il": "Düzce",
-            "adres": "Merkez, Çıraklık Meslek Okulu yanı / Düzce",
-            "telefon": "",
-            "latitude": 40.8438,
-            "longitude": 31.1565
         },
         {
             "isim": "İstanbul Üniversitesi Sosyal Tesisleri Baltalimanı",
