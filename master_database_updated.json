@@ -27383,15 +27383,6 @@
             "longitude": 28.328557726595278
         },
         {
-            "isim": "Selçuk Şehit Er Mehmet Yüce İMKB Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
-            "tip": "Uygulama Oteli",
-            "il": "Aydın",
-            "adres": "Kadınlar Denizi Son Durak, Kuşadası, Aydın",
-            "telefon": "02328927644",
-            "latitude": 37.95340051013628,
-            "longitude": 27.37117778036544
-        },
-        {
             "isim": "Söke Öğretmenevi",
             "tip": "Öğretmenevi",
             "il": "Aydın",
@@ -35912,8 +35903,8 @@
         {
             "isim": "Kefken Özel Eğitim Merkezi K.lığı",
             "tip": "Orduevi",
-            "il": "Sakarya",
-            "adres": "Semerciler, Çark Cd. No:151, 54100 Selahiye Köyü/Adapazarı/Sakarya",
+            "il": "Kocaeli",
+            "adres": "Kefken, Kandıra Kefken Yolu No:272, 41600 Kandıra/Kocaeli",
             "telefon": "0 262 563 68 93",
             "latitude": 41.17490069457169,
             "longitude": 30.232000547518677
@@ -36523,7 +36514,7 @@
             "tip": "Polisevi",
             "il": "Sinop",
             "adres": "Gelincik Mahallesi. Sinop Boyabat Şosesi. Yeni Emniyet Sarayı Arkası. SİNOP",
-            "telefon": "0",
+            "telefon": "",
             "latitude": 42.01672249247856,
             "longitude": 35.181379881282595
         },
@@ -39389,10 +39380,10 @@
             "longitude": 27.608792
         },
         {
-            "isim": "Sakarya Üniversitesi Kırkpınar Turizm Meslek Yüksekokulu Uygulama Oteli",
+            "isim": "SUBÜ Sapanca Park Uygulama Oteli",
             "tip": "Uygulama Oteli",
             "il": "Sakarya",
-            "adres": "Kırkpınar Mah., Taşkın Sk.-Sapanca/SAKARYA",
+            "adres": "Soğuksu Mah. Bağdat Cad. Taşkın Sok. No:16, Kırkpınar, 54600 Sapanca/Sakarya",
             "telefon": "(0264) 592 25 30",
             "latitude": 40.6997117,
             "longitude": 30.2014633,

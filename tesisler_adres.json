@@ -1340,12 +1340,6 @@
                       "ilce":  "Didim"
                   },
                   {
-                      "il":  "Aydın",
-                      "isim":  "Selçuk Şehit Er Mehmet Yüce İMKB Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
-                      "adres":  "Atatürk, Kubilay Cd. No:3, 35920 Selçuk/İzmir",
-                      "ilce":  "Kuşadası"
-                  },
-                  {
                       "il":  "Balıkesir",
                       "isim":  "Balıkesir Orduevi",
                       "adres":  "Paşa Alanı, Bandırma Cd. Yaylada AVM No:74/1, 10200 Karesi/Balıkesir",
@@ -6528,10 +6522,10 @@
                       "ilce":  "Adapazarı"
                   },
                   {
-                      "il":  "Sakarya",
+                      "il":  "Kocaeli",
                       "isim":  "Kefken Özel Eğitim Merkezi K.lığı",
                       "adres":  "Kefken, Kandıra Kefken Yolu No:272, 41600 Kandıra/Kocaeli",
-                      "ilce":  ""
+                      "ilce":  "Kandıra"
                   },
                   {
                       "il":  "Sakarya",
@@ -14113,8 +14107,8 @@
                   },
                   {
                       "il":  "Sakarya",
-                      "isim":  "Sakarya Üniversitesi Kırkpınar Turizm Meslek Yüksekokulu Uygulama Oteli",
-                      "adres":  "",
+                      "isim":  "SUBÜ Sapanca Park Uygulama Oteli",
+                      "adres":  "Soğuksu Mah. Bağdat Cad. Taşkın Sok. No:16, Kırkpınar, 54600 Sapanca/Sakarya",
                       "ilce":  "Sapanca"
                   },
                   {
@@ -14210,7 +14204,7 @@
                   {
                       "il":  "İzmir",
                       "isim":  "İzmir Selçuk Uygulama Oteli",
-                      "adres":  "",
+                      "adres":  "Atatürk Mah. Kubilay Cad. No:3, 35920 Selçuk/İzmir",
                       "ilce":  "Selçuk"
                   },
                   {

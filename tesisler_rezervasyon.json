@@ -1513,12 +1513,6 @@
         "eposta": "infoataturk@dhmi.gov.tr"
     },
     {
-        "il": "Sakarya",
-        "isim": "Sakarya Üniversitesi Kırkpınar Turizm Meslek Yüksekokulu Uygulama Oteli",
-        "rezervasyonUrl": "",
-        "eposta": "sostesis@sakarya.edu.tr"
-    },
-    {
         "il": "Diyarbakır",
         "isim": "Diyarbakır Gümrük Md.lüğü Misafirhanesi",
         "rezervasyonUrl": "",
@@ -4510,8 +4504,8 @@
         "eposta": "bahcesarayaso11@hotmail.com"
     },
     {
-        "il": "Aydın",
-        "isim": "Selçuk Şehit Er Mehmet Yüce İMKB Mesleki ve Teknik Anadolu Lisesi Uygulama Oteli",
+        "il": "İzmir",
+        "isim": "İzmir Selçuk Uygulama Oteli",
         "rezervasyonUrl": "",
         "eposta": "965263@meb.k12.tr"
     },
