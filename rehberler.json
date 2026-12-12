@@ -3,28 +3,54 @@
     {
       "id": "dogu-ekspresi-2026-2027",
       "kategori": "rota",
-      "baslik": "Doğu Ekspresi 2026–2027 Rehberi",
-      "altBaslik": "Ankara–Kars hattında Ana Hat ile Turistik Doğu Ekspresi farkı, bilet takibi ve güzergah üzerindeki kamu misafirhaneleri.",
-      "rozet": "Özel Rota",
+      "baslik": "Doğu Ekspresi 2026–2027: Fiyatlar & Hangi Vagon?",
+      "altBaslik": "Turistik ve Ana Hat Doğu Ekspresi kış fiyatları, vagon farkları, bilet alma ipuçları, sık sorulan sorular ve tur seçenekleri.",
+      "rozet": "Kış Rotası",
       "ucretsizMi": false,
-      "guncellemeTarihi": "2026-12-11",
+      "guncellemeTarihi": "2026-12-12",
       "aktif": true,
       "yayinBaslangic": "2026-10-01",
-      "yayinBitis": "2027-04-30",
-      "oncelik": 10,
+      "yayinBitis": "2027-03-15",
+      "oncelik": 1,
       "resmiLink": "https://ebilet.tcddtasimacilik.gov.tr",
-      "bagliIller": ["Kars", "Erzurum", "Erzincan", "Sivas"],
+      "bagliIller": [
+        "Ankara",
+        "Kars",
+        "Erzurum",
+        "Erzincan",
+        "Sivas"
+      ],
       "ozetKutular": [
-        { "etiket": "Hat", "deger": "Ankara ↔ Kars" },
-        { "etiket": "Tren Tipi", "deger": "Ana Hat & Turistik" },
-        { "etiket": "Bilet Kanalı", "deger": "TCDD Taşımacılık" },
-        { "etiket": "Öne Çıkan İl", "deger": "Kars, Erzurum, Erzincan" }
+        {
+          "etiket": "Turistik Yataklı",
+          "deger": "15.000–20.000 TL / 2 kişilik oda"
+        },
+        {
+          "etiket": "Ana Hat Kuşetli",
+          "deger": "1.585 TL / kişi"
+        },
+        {
+          "etiket": "Ana Hat Pulman",
+          "deger": "920 TL / kişi"
+        },
+        {
+          "etiket": "Turistik Sezon",
+          "deger": "21 Ara 2026 – 12 Mar 2027"
+        }
       ],
       "maddeler": [
-        "Ana Hat Doğu Ekspresi düzenli sefer yapar; pulman ve örtülü kuşetli vagon seçenekleriyle çok daha ekonomik seyahat imkânı sunar.",
-        "Turistik Doğu Ekspresi ise seçili istasyonlarda gezi amaçlı uzun duruşlar yapar ve ayrı fiyatlandırmaya tabidir.",
-        "Kış yoğunluğunda biletler satışa açıldığı anda hızla tükendiği için TCDD Taşımacılık resmi e-bilet kanalı üzerinden duyuru ve satış saatlerini takip edin.",
-        "Kars ve Erzurum'da sezonluk yoğunluk arttığından konaklama için kamu misafirhanelerini erken tarihte aramanız önerilir."
+        "İki farklı tren: Turistik Doğu Ekspresi yalnızca yataklı vagonludur ve Erzincan, Erzurum, İliç, Divriği, Sivas duraklarında saatlerce gezi molası verir. Ana Hat Doğu Ekspresi her gün sefer yapar; pulman ve kuşetli vagonlarla daha ekonomiktir, gezi molası yoktur.",
+        "Turistik sefer günleri: Ankara → Kars, 21 Aralık 2026 – 10 Mart 2027 arası Pazartesi, Çarşamba ve Cuma. Kars → Ankara, 23 Aralık 2026 – 12 Mart 2027 arası Çarşamba, Cuma ve Pazar.",
+        "Turistik fiyatlar (2 kişilik oda başına): Ankara → Kars 16.500 TL (düşük sezon), 20.000 TL (yüksek sezon). Kars → Ankara 15.000 TL (23 Aralık – 17 Ocak), 18.000 TL (20 Ocak sonrası). Kişi başı yaklaşık 7.500–10.000 TL'dir; yemekler dahil değildir.",
+        "Ana Hat fiyatlar (kişi başı): Pulman 920 TL, örtülü kuşetli 1.585 TL. 4 kişilik kuşetli kompartımanın tamamı 6.340 TL.",
+        "Hangi vagonu seçmeli? Konfor ve gezi için Turistik yataklı (lavabo, mini buzdolabı, priz, ısıtma). Bütçe ve arkadaş grubu için Ana Hat kuşetli; 4 kişilik kompartımanı tamamen alırsanız yabancı yolcu yerleşmez. Pulman en ucuzudur ancak 24 saati aşan yolculukta yorucudur.",
+        "Bilet nasıl alınır? Başvuru veya kura yoktur. Biletler TCDD Taşımacılık e-bilet sitesi ve mobil uygulamasından satılır. İptal ve iadelerle yer açılabildiği için dolu görünen tarihleri sık kontrol edin; T.C. kimlik numaranızı hazır tutun ve kartınızı internet alışverişine açın.",
+        "Yemekli vagon (Turistik): Kahvaltı tabağı 360 TL, mercimek çorbası 160 TL, ızgara köfte 360 TL, saç kavurma 490 TL, çay 35 TL, Türk kahvesi 75 TL, salep 120 TL.",
+        "Yanınıza alın: Termal içlik, kar botu, eldiven ve bere; termos, çoklu priz, nakit para (kart ve internet her noktada çalışmayabilir), ıslak mendil, tuvalet kâğıdı ve çöp poşeti.",
+        "Tek kişi gidebilir miyim? Turistik trende biletler 2 kişilik oda olarak satıldığından tek yolcunun odanın tamamını ödemesi gerekebilir. Ana Hat trende kişi başı bilet alınabilir.",
+        "Kars'ta ne yapılır? Ani Ören Yeri, Kars Kalesi, hava koşullarına göre Çıldır Gölü'nde atlı kızak ve Sarıkamış'ta kayak. Sezonda konaklama hızla dolduğu için Kars ve Erzurum'daki kamu misafirhanelerini Rotalink'ten erkenden inceleyin.",
+        "Bilet bulamazsam? Turistik tren biletlerinin bir bölümü TÜRSAB belgeli acentelerin turlarıyla satılır. Tatilbudur, Tatilsepeti ve Jolly gibi büyük firmalar uçak + tren + otel paketleri sunar. Satın almadan önce paket içeriğini ve acentenin TÜRSAB belge numarasını tursab.org.tr üzerinden kontrol edin.",
+        "Fiyatlar 12 Aralık 2026 itibarıyla basında yer alan TCDD duyurularına dayanır. Güncel fiyat ve boş yer için TCDD e-bilet ekranını esas alın."
       ]
     },
     {
