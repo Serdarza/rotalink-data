@@ -4,7 +4,7 @@
       "id": "erciyes-kayak-2026-2027",
       "kategori": "rota",
       "baslik": "Erciyes Kayak Rehberi 2026–2027: Biletler, Kiralama & Konaklama",
-      "altBaslik": "Biniş fiyatları, ekipman kiralama, 1 günlük maliyet, dağdaki polisevi ve Kayseri'deki uygun kamu tesisleri tek sayfada.",
+      "altBaslik": "Pistler ve uzunlukları, biletler, kiralama, ulaşım, 1 günlük maliyet, dağdaki polisevi ve Kayseri'deki uygun kamu tesisleri tek sayfada.",
       "rozet": "Kış Rotası",
       "ucretsizMi": false,
       "guncellemeTarihi": "2026-12-13",
@@ -31,23 +31,28 @@
         },
         {
           "etiket": "1 Gün Maliyet",
-          "deger": "≈ 2.450 TL"
+          "deger": "≈ 2.750 TL"
         }
       ],
       "maddeler": [
-        "Rakamlarla Erciyes\nZirve: 3.917 m\nToplam pist: 112 km (41 pist)\nEn uzun pist: 4.210 m\nMekanik tesis: 20 (2026–27 sezonu)\nGiriş kapıları: Tekir, Hisarcık, Develi, Hacılar\nKayseri merkeze uzaklık: yaklaşık 25 km",
+        "Rakamlarla Erciyes\nZirve: 3.917 m\nToplam pist: 112 km (41 pist)\nPist yüksekliği: 2.088 – 3.346 m\nGondol: Lifos (Hacılar) ve Tekir\nGiriş kapıları: Tekir, Hisarcık, Develi, Hacılar\nKayseri merkeze uzaklık: yaklaşık 25 km",
+        "Pist zorlukları (41 pist)\nMavi – Kolay (0–25° eğim): 18 pist (1'i eğitim pisti)\nKırmızı – Orta (25–40° eğim): 17 pist\nSiyah – Zor (40° ve üzeri): 6 pist",
+        "En uzun pistler\nPist 14 (Siyah): 4.210 m · 3.346 m'den 2.268 m'ye\nPist 7 (Mavi): 2.882 m · kolay pistlerin en uzunu\nPist 1b (Kırmızı): 2.673 m\nPist 2 (Kırmızı): 2.665 m\nPist 4 (Kırmızı): 2.624 m · 2.088 m'ye kadar iner",
+        "Yeni başlayanlar için\nEğitim pisti 11a (640 m, Hisarcık T-Bar bölgesi)\nYürüyen bantlar: Hacılar, Tekir, Hisarcık ve Develi kapılarında\nKızak alanları: Tekir, Hisarcık ve Hacılar\nKolay pistler: 7, 13, 11, 5, 3 (mavi)",
         "Bilet fiyatları 2026–27 (yetişkin / çocuk)\nTek biniş: 150 TL / 125 TL\n7 biniş: 1.000 TL / 750 TL\n200 biniş: 16.000 TL / 13.000 TL\nYaya bileti (kayaksız teleferik): 125 TL / 75 TL",
         "Günlük bilet yok: Erciyes'te biletler biniş (çıkış) sayısına göre satılır. Bir günde birkaç kez kayacaksanız 7'li paket en mantıklısıdır; binişi yaklaşık 143 TL'ye düşer.",
-        "Ekipman kiralama (2025–26 sezonu fiyatları, bu sezon artmış olabilir)\nKayak takımı: 700 TL\nSnowboard takımı: 800 TL\nMont: 300 TL · Pantolon: 300 TL\nKask: 150 TL · Gözlük: 150 TL · Eldiven: 150 TL",
-        "Kayak dersi (2025–26 sezonu fiyatları)\nÖzel ders 1 kişi: 4.000 TL\n2 kişi: 7.500 TL · 3 kişi: 9.000 TL\nGüncel ders ücretlerini kayak okulundan teyit edin.",
-        "1 kişi 1 gün tahmini maliyet\n7 biniş: 1.000 TL\nKayak takımı: 700 TL\nMont + pantolon: 600 TL\nKask: 150 TL\nToplam: yaklaşık 2.450 TL (yemek ve ulaşım hariç). Kendi kıyafetiniz varsa yaklaşık 1.850 TL.",
+        "Ekipman kiralama (günlük, resmî site)\nKayak: 800 TL · Snowboard: 1.000 TL\nTakım (mont + pantolon): 750 TL\nMont: 400 TL · Pantolon: 400 TL\nKask: 200 TL · Gözlük: 200 TL · Eldiven: 200 TL\nKiralama noktası: Kartanesi Kayak Evi · 0505 567 88 38",
+        "Zorunlu kurallar: Kask takmak zorunludur (kayak ve snowboard). Kayağın freni, snowboardda bacak bağı olmalıdır. Çocuklar yetişkin olmadan lift kullanamaz. İlk yardım pist güvenlik ve sağlık ekiplerince ücretsiz verilir.",
+        "Kayak dersi (saatlik, 2025–26 sezonu fiyatları)\n1 kişi: 4.000 TL · 2 kişi: 7.000 TL\n3 kişi: 9.000 TL · 4 kişi: 10.000 TL\n5+ kişi: kişi başı 2.250 TL\nGüncel ücretleri kayak okulundan teyit edin.",
+        "1 kişi 1 gün tahmini maliyet\n7 biniş: 1.000 TL\nKayak: 800 TL\nTakım (mont + pantolon): 750 TL\nKask: 200 TL\nToplam: yaklaşık 2.750 TL (yemek ve ulaşım hariç). Kendi kıyafetiniz varsa yaklaşık 2.000 TL.",
+        "Ulaşım: Belediye otobüsü\nKayseri Büyükşehir Ulaşım A.Ş. hafta sonu (Cumartesi–Pazar) Kale Önü duraklarından Erciyes'e sefer yapar.\nGidiş: 08:30 · 09:30 · 10:00 · 10:30 · 11:00 · 11:30\nDönüş: 14:30 · 15:30 · 16:00 · 16:30 · 17:00 · 17:30\nHava ve yol durumuna göre seferler değişebilir.",
+        "Ulaşım: Araçla\nKayseri merkeze yaklaşık 25 km. Araçta kış lastiği ve zincir bulundurun; kar yağışında yol durumunu yola çıkmadan kontrol edin.",
         "Dağda kamu tesisi: Erciyes Polisevi ve Kayak Merkezi (Tekir Yaylası, Hisarcık)\nÇift kişilik oda: 1.715 TL (teşkilat) · 2.450 TL · 3.430 TL (onaylı misafir)\n3 kişilik aile odası: 2.590 TL · 3.700 TL · 5.180 TL\n4 kişilik aile odası: 4.300 TL · 6.020 TL (onaylı misafir)\n5 kişilik aile odası: 3.360 TL · 4.800 TL · 6.720 TL\nFiyatlar oda/gece, Emniyet 2026 tarifesi. Kayak sezonunda yarım pansiyon tarifesi uygulanabilir; rezervasyon öncesi tesisi arayın.",
         "Kayseri şehir merkezinde uygun kamu seçenekleri (sivil, gecelik)\nBünyan Sabancı Öğretmenevi: 1.200 TL\nErciyes Üniversitesi Kızılay Konukevi: 2.527 TL\nKayseri Polisevi, Erciyes Üniversitesi Uygulama Oteli ve diğer tesislerin fiyat ve telefonları Rotalink'te Kayseri sayfasında.",
         "Kimler kalabilir? Kamu tesislerinde fiyatlar statüye göre değişir: kurum mensubu, kamu personeli ve sivil/onaylı misafir için ayrı tarife uygulanır. Sivil kabulü ve boş oda durumunu mutlaka telefonla sorun.",
-        "Ulaşım: Erciyes, Kayseri merkezine yaklaşık 25 km uzaklıktadır. Kış lastiği ve zincir bulundurun; kar yağışında yol koşullarını yola çıkmadan kontrol edin.",
-        "Yanınıza alın: Su geçirmez mont ve pantolon, termal içlik, eldiven, bere, kayak gözlüğü veya güneş gözlüğü, güneş kremi (karda güneş yansıması güçlüdür), yedek çorap.",
-        "Sezon açılışı: 2026–27 sezonunun açılış tarihi kar durumuna bağlıdır, aralık ayı içinde açılması bekleniyor. Açılış, gece kayağı ve çalışma saatleri için Erciyes Kayak resmî sitesini kontrol edin.",
-        "Bilet fiyatları 26 Kasım 2026 tarihli basın haberlerine, konaklama fiyatları 2026 resmî tarifelerine dayanır. Güncel fiyatlar için tesisleri arayın."
+        "Yanınıza alın: Su geçirmez mont ve pantolon, termal içlik, eldiven, bere, kayak gözlüğü, güneş kremi (karda güneş yansıması güçlüdür), yedek çorap.",
+        "Akşam kayağı: Resmî sitede yarıyıl tatilinde her akşam, sezon boyunca Cuma ve Cumartesi akşamları aydınlatmalı pist 13'te kayak yapılabildiği belirtilir. Saatler hava durumuna bağlıdır; gitmeden 0505 567 88 38'den teyit edin.",
+        "Kaynaklar: Pist, kiralama ve kurallar erciyeskayak.com; bilet fiyatları 26 Kasım 2026 basın haberleri; otobüs seferleri kayseri.bel.tr; konaklama 2026 resmî tarifeleri. Güncel bilgi için tesisleri arayın."
       ]
     },
     {

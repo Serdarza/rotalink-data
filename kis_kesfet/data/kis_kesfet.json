@@ -1,6 +1,6 @@
 {
   "aciklama": "Kış Keşfet yayın dosyası. Kayak, termal ve kış rotası taramaları ayrı GitHub Actions ile aylık güncellenir. Ana misafirhane ve fiyat verisine dokunulmaz.",
-  "sonBirlestirme": "2026-12-04",
+  "sonBirlestirme": "2026-12-13",
   "kayitlar": [
     {
       "id": "kayak-bursa-uludag",
@@ -261,7 +261,7 @@
       "ilce": "",
       "isim": "Erciyes Kayak Merkezi",
       "kurumTuru": "Kış sporları merkezi",
-      "kisaAciklama": "Türkiye'nin en geniş kayak altyapılarından biri. Dört kapıdan girilir; gondol ve telesiyej hattı vardır.",
+      "kisaAciklama": "Türkiye'nin en büyük kayak alanlarından biri: 41 pist, 112 km. Dört kapıdan girilir; Lifos ve Tekir gondolları vardır. Kask zorunludur.",
       "adres": "Kayseri'ye yaklaşık 25 km, Erciyes Dağı",
       "telefon": "0352 342 39 17",
       "kullanimTuru": "Günübirlik ve konaklamalı",
@@ -273,6 +273,10 @@
           "deger": "Kayseri'ye yaklaşık 25 km"
         },
         {
+          "baslik": "Zirve",
+          "deger": "3.917 m"
+        },
+        {
           "baslik": "Pist sayısı",
           "deger": "41 pist"
         },
@@ -281,20 +285,56 @@
           "deger": "112 km"
         },
         {
-          "baslik": "En uzun pist",
-          "deger": "4210 m"
+          "baslik": "Pist zorlukları",
+          "deger": "18 mavi (kolay) · 17 kırmızı (orta) · 6 siyah (zor)"
         },
         {
-          "baslik": "Mekanik tesis",
-          "deger": "19 tesis, 2 gondol"
+          "baslik": "En uzun pist",
+          "deger": "Pist 14 (siyah): 4.210 m"
+        },
+        {
+          "baslik": "En uzun kolay pist",
+          "deger": "Pist 7 (mavi): 2.882 m"
+        },
+        {
+          "baslik": "Acemi alanı",
+          "deger": "Eğitim pisti 11a (640 m) ve 4 kapıda yürüyen bant"
+        },
+        {
+          "baslik": "Gondollar",
+          "deger": "Lifos (Hacılar, 2.495 m) · Tekir (1.602 m)"
         },
         {
           "baslik": "Giriş kapıları",
           "deger": "Develi, Tekir, Hisarcık, Hacılar"
+        },
+        {
+          "baslik": "Bilet",
+          "deger": "Günlük bilet yok · tek biniş 150 TL · 7 biniş 1.000 TL · yaya 125 TL"
+        },
+        {
+          "baslik": "Kiralama (günlük)",
+          "deger": "Kayak 800 TL · snowboard 1.000 TL · mont+pantolon 750 TL · kask 200 TL"
+        },
+        {
+          "baslik": "Zorunlu",
+          "deger": "Kask (kayak ve snowboard)"
+        },
+        {
+          "baslik": "Belediye otobüsü",
+          "deger": "Cumartesi–Pazar, Kale Önü'nden 08:30–11:30 arası; dönüş 14:30–17:30"
+        },
+        {
+          "baslik": "Dağda kamu konaklama",
+          "deger": "Erciyes Polisevi (Tekir Yaylası) · onaylı misafir çift kişilik oda 3.430 TL (2026)"
+        },
+        {
+          "baslik": "Akşam kayağı",
+          "deger": "Yarıyılda her akşam, sezonda Cuma–Cumartesi · pist 13"
         }
       ],
       "resmiKaynak": "https://kulturportali.gov.tr/turkiye/kayseri/turizmaktiviteleri/erciyes-dagi--kayak-merkezi-",
-      "sonDogrulama": "2026-12-02",
+      "sonDogrulama": "2026-12-13",
       "pistHaritasi": {
         "sayfaUrl": "https://www.erciyeskayak.com/tr/pist-haritasi",
         "gorselUrl": "https://www.erciyeskayak.com/img/gallery/erciyes-pist-haritasi.png",
