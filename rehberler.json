@@ -1,6 +1,56 @@
 {
   "rehberler": [
     {
+      "id": "erciyes-kayak-2026-2027",
+      "kategori": "rota",
+      "baslik": "Erciyes Kayak Rehberi 2026–2027: Biletler, Kiralama & Konaklama",
+      "altBaslik": "Biniş fiyatları, ekipman kiralama, 1 günlük maliyet, dağdaki polisevi ve Kayseri'deki uygun kamu tesisleri tek sayfada.",
+      "rozet": "Kış Rotası",
+      "ucretsizMi": false,
+      "guncellemeTarihi": "2026-12-13",
+      "aktif": true,
+      "yayinBaslangic": "2026-12-01",
+      "yayinBitis": "2027-04-30",
+      "oncelik": 2,
+      "resmiLink": "https://www.erciyeskayak.com",
+      "bagliIller": [
+        "Kayseri"
+      ],
+      "ozetKutular": [
+        {
+          "etiket": "Zirve",
+          "deger": "3.917 m"
+        },
+        {
+          "etiket": "Pistler",
+          "deger": "112 km · 41 pist"
+        },
+        {
+          "etiket": "Tek Biniş",
+          "deger": "150 TL"
+        },
+        {
+          "etiket": "1 Gün Maliyet",
+          "deger": "≈ 2.450 TL"
+        }
+      ],
+      "maddeler": [
+        "Rakamlarla Erciyes\nZirve: 3.917 m\nToplam pist: 112 km (41 pist)\nEn uzun pist: 4.210 m\nMekanik tesis: 20 (2026–27 sezonu)\nGiriş kapıları: Tekir, Hisarcık, Develi, Hacılar\nKayseri merkeze uzaklık: yaklaşık 25 km",
+        "Bilet fiyatları 2026–27 (yetişkin / çocuk)\nTek biniş: 150 TL / 125 TL\n7 biniş: 1.000 TL / 750 TL\n200 biniş: 16.000 TL / 13.000 TL\nYaya bileti (kayaksız teleferik): 125 TL / 75 TL",
+        "Günlük bilet yok: Erciyes'te biletler biniş (çıkış) sayısına göre satılır. Bir günde birkaç kez kayacaksanız 7'li paket en mantıklısıdır; binişi yaklaşık 143 TL'ye düşer.",
+        "Ekipman kiralama (2025–26 sezonu fiyatları, bu sezon artmış olabilir)\nKayak takımı: 700 TL\nSnowboard takımı: 800 TL\nMont: 300 TL · Pantolon: 300 TL\nKask: 150 TL · Gözlük: 150 TL · Eldiven: 150 TL",
+        "Kayak dersi (2025–26 sezonu fiyatları)\nÖzel ders 1 kişi: 4.000 TL\n2 kişi: 7.500 TL · 3 kişi: 9.000 TL\nGüncel ders ücretlerini kayak okulundan teyit edin.",
+        "1 kişi 1 gün tahmini maliyet\n7 biniş: 1.000 TL\nKayak takımı: 700 TL\nMont + pantolon: 600 TL\nKask: 150 TL\nToplam: yaklaşık 2.450 TL (yemek ve ulaşım hariç). Kendi kıyafetiniz varsa yaklaşık 1.850 TL.",
+        "Dağda kamu tesisi: Erciyes Polisevi ve Kayak Merkezi (Tekir Yaylası, Hisarcık)\nÇift kişilik oda: 1.715 TL (teşkilat) · 2.450 TL · 3.430 TL (onaylı misafir)\n3 kişilik aile odası: 2.590 TL · 3.700 TL · 5.180 TL\n4 kişilik aile odası: 4.300 TL · 6.020 TL (onaylı misafir)\n5 kişilik aile odası: 3.360 TL · 4.800 TL · 6.720 TL\nFiyatlar oda/gece, Emniyet 2026 tarifesi. Kayak sezonunda yarım pansiyon tarifesi uygulanabilir; rezervasyon öncesi tesisi arayın.",
+        "Kayseri şehir merkezinde uygun kamu seçenekleri (sivil, gecelik)\nBünyan Sabancı Öğretmenevi: 1.200 TL\nErciyes Üniversitesi Kızılay Konukevi: 2.527 TL\nKayseri Polisevi, Erciyes Üniversitesi Uygulama Oteli ve diğer tesislerin fiyat ve telefonları Rotalink'te Kayseri sayfasında.",
+        "Kimler kalabilir? Kamu tesislerinde fiyatlar statüye göre değişir: kurum mensubu, kamu personeli ve sivil/onaylı misafir için ayrı tarife uygulanır. Sivil kabulü ve boş oda durumunu mutlaka telefonla sorun.",
+        "Ulaşım: Erciyes, Kayseri merkezine yaklaşık 25 km uzaklıktadır. Kış lastiği ve zincir bulundurun; kar yağışında yol koşullarını yola çıkmadan kontrol edin.",
+        "Yanınıza alın: Su geçirmez mont ve pantolon, termal içlik, eldiven, bere, kayak gözlüğü veya güneş gözlüğü, güneş kremi (karda güneş yansıması güçlüdür), yedek çorap.",
+        "Sezon açılışı: 2026–27 sezonunun açılış tarihi kar durumuna bağlıdır, aralık ayı içinde açılması bekleniyor. Açılış, gece kayağı ve çalışma saatleri için Erciyes Kayak resmî sitesini kontrol edin.",
+        "Bilet fiyatları 26 Kasım 2026 tarihli basın haberlerine, konaklama fiyatları 2026 resmî tarifelerine dayanır. Güncel fiyatlar için tesisleri arayın."
+      ]
+    },
+    {
       "id": "dogu-ekspresi-2026-2027",
       "kategori": "rota",
       "baslik": "Doğu Ekspresi 2026–2027: Fiyatlar & Hangi Vagon?",
