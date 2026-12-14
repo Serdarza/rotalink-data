@@ -1,0 +1,58 @@
+name: Günlük akaryakıt fiyatları güncellemesi
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # Her gün 05:00 UTC = 08:00 Türkiye
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "DRY RUN (dosyaya yazmaz)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rotalink-fuel-prices-write
+  cancel-in-progress: false
+
+jobs:
+  update-fuel-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Güncel pompa fiyatlarını çek
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python scripts/update_fuel_prices.py --dry-run
+          else
+            python scripts/update_fuel_prices.py
+          fi
+
+      - name: JSON sözdizimini doğrula
+        if: env.DRY_RUN != 'true'
+        run: python -c "import json, pathlib; d = json.loads(pathlib.Path('yakit_fiyatlari.json').read_text(encoding='utf-8')); assert all(k in d for k in ('benzin', 'motorin', 'lpg', 'elektrik_kwh'))"
+
+      - name: Değişiklik varsa commit ve push
+        if: env.DRY_RUN != 'true'
+        run: |
+          git config user.name "rotalink-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yakit_fiyatlari.json
+          if git diff --cached --quiet; then
+            echo "Akaryakıt fiyatlarında değişiklik yok, commit atılmadı."
+            exit 0
+          fi
+          git commit -m "chore(fuel): daily fuel prices update"
+          git pull --rebase origin main
+          git push origin HEAD:main
