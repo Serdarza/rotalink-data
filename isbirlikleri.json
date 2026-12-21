@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21",
+  "guncelleme": "2026-12-22",
   "isbirlikleri": [
     {
       "id": "istanbul-sgk-uskudar-bogaza-sifir-iglo",
@@ -30,6 +30,41 @@
       "whatsapp": "0501 794 36 00",
       "telefon": "0216 343 03 08",
       "webUrl": "",
+      "enlem": null,
+      "boylam": null,
+      "aktif": true,
+      "yayinBaslangic": "2026-12-21",
+      "yayinBitis": "",
+      "guncellemeTarihi": "2026-12-21"
+    },
+    {
+      "id": "istanbul-ibb-bogaz-manzarasinda-kahvalti",
+      "isletmeAdi": "İBB Sosyal Tesisleri – Boğaz Manzarasında Kahvaltı",
+      "il": "İstanbul",
+      "ilce": "Üsküdar · Beyoğlu · Beykoz",
+      "kategori": "restoran",
+      "indirimBaslik": "Boğaz Manzarasında Kahvaltı 300 TL · Çay 12,50 TL",
+      "aciklama": "İBB'nin Boğaz kıyısındaki Fethipaşa, Cihangir, Çamlıca, Beykoz Sahil ve Arnavutköy sosyal tesisleri herkese açık; Boğaz manzaralı kahvaltı tabağı 300 TL.",
+      "indirimKodu": "",
+      "sartlar": [
+        "Fethipaşa Sosyal Tesisi (Üsküdar): Kahvaltı tabağı 300 TL · Çay 12,50 TL",
+        "Cihangir Sosyal Tesisi (Beyoğlu): Kahvaltı tabağı 300 TL · Tost 120 TL · Çay 20 TL",
+        "Çamlıca Sosyal Tesisi & Beykoz Sahil (Çubuklu): Kahvaltı tabağı 300 TL · Çay 12,50 TL",
+        "Arnavutköy Sosyal Tesisi (Beşiktaş): Çay 12,50 TL",
+        "Ödemeler İstanbulkart veya banka/kredi kartıyla yapılır, nakit geçmez",
+        "Paşalimanı, Emirgan Pembe Köşk ve İstinye dahil güncel menüler resmî web sitesindedir"
+      ],
+      "gorseller": [
+        "https://admin.rotalink.tr/media/36b31280-89f8-4cbf-abbe-080cd6a7e433.webp"
+      ],
+      "vitrinMi": true,
+      "listeSabitMi": true,
+      "yildizliMi": false,
+      "rozetMetni": "",
+      "oncelik": 2,
+      "whatsapp": "",
+      "telefon": "",
+      "webUrl": "https://tesislerimiz.ibb.istanbul",
       "enlem": null,
       "boylam": null,
       "aktif": true,
