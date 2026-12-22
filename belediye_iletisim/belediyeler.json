@@ -1393,7 +1393,7 @@
         "Boğazkale Belediyesi Hattuşa Sosyal Tesisi"
       ],
       "alan_adi": "bogazkale.bel.tr",
-      "eposta": "bilgi@bogazkale.bel.tr",
+      "eposta": null,
       "kaynak_url": "https://bogazkale.bel.tr/",
       "son_kontrol": "2026-12-01"
     },
@@ -2073,7 +2073,7 @@
         "İspir Belediyesi Yedigöller Kafe"
       ],
       "alan_adi": "ispir.bel.tr",
-      "eposta": "bilgi@ispir.bel.tr",
+      "eposta": null,
       "kaynak_url": "https://ispir.bel.tr/",
       "son_kontrol": "2026-12-01"
     },
@@ -6657,7 +6657,7 @@
         "Doğanşar Belediyesi Aile Çay Bahçesi"
       ],
       "alan_adi": "dogansar.bel.tr",
-      "eposta": "bilgi@dogansar.bel.tr",
+      "eposta": null,
       "kaynak_url": "https://dogansar.bel.tr/",
       "son_kontrol": "2026-12-01"
     },
