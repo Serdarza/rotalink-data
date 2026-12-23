@@ -1393,9 +1393,9 @@
         "Boğazkale Belediyesi Hattuşa Sosyal Tesisi"
       ],
       "alan_adi": "bogazkale.bel.tr",
-      "eposta": null,
-      "kaynak_url": "https://bogazkale.bel.tr/",
-      "son_kontrol": "2026-12-01"
+      "eposta": "bogazkalebelediyesi@gmail.com",
+      "kaynak_url": "https://bogazkale.bel.tr/kurumsal/birimler/yazi-isleri-muduru",
+      "son_kontrol": "2026-12-22"
     },
     "corum:corum": {
       "belediye": "Çorum Belediyesi",
@@ -2073,9 +2073,9 @@
         "İspir Belediyesi Yedigöller Kafe"
       ],
       "alan_adi": "ispir.bel.tr",
-      "eposta": null,
-      "kaynak_url": "https://ispir.bel.tr/",
-      "son_kontrol": "2026-12-01"
+      "eposta": "ispirbelediyesi@hotmail.com",
+      "kaynak_url": "https://www.ispir.gov.tr/ispir-belediye-baskanligindan-sanayi-sitesi-yapim-ilani",
+      "son_kontrol": "2026-12-22"
     },
     "erzurum:karacoban": {
       "belediye": "Karaçoban Belediyesi",
